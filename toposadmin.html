@@ -265,7 +265,7 @@
     .pijl { width: 8px; height: 8px; border-right: 2px solid var(--gedempt); border-bottom: 2px solid var(--gedempt); transform: rotate(45deg); transition: transform .2s var(--spring); justify-self: center; }
     .rij-kop[aria-expanded="true"] .pijl { transform: rotate(225deg); }
     .rij-inhoud { border-top: 1px solid var(--border); padding: 4px 16px 16px; min-width: 0; }
-    @media (max-width: 600px) { .rij-kop { grid-template-columns: minmax(0, 1fr) 14px; } .rij-kop .status { grid-row: 2; justify-self: start; } .rij-kop .pijl { grid-column: 2; grid-row: 1; } }
+    @media (max-width: 600px) { .rij-kop { grid-template-columns: minmax(0, 1fr) 14px; } .rij-kop .rij-status { grid-row: 2; justify-self: start; } .rij-kop .pijl { grid-column: 2; grid-row: 1; } }
     .fb-uitleg { margin: 12px 0 0; font-size: 14.5px; line-height: 1.6; white-space: pre-wrap; overflow-wrap: anywhere; }
     .fb-links { display: flex; flex-wrap: wrap; gap: 4px 18px; }
     .bijlagen { list-style: none; margin: 10px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
@@ -318,6 +318,46 @@
     .notitie-knoppen .knop:disabled { cursor: wait; }
     .notitie-vorm .secundair { background: #fff; }
     .notitie-vorm .melding { margin-top: 12px; }
+
+    /* Gesprek per ticket: gegevens links, melding en reacties rechts, reactie onderaan */
+    .rij-status { display: inline-flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 6px 8px; }
+    .nieuw-label { display: inline-flex; align-items: center; background: var(--oranje); color: #fff; border-radius: 999px; padding: 2px 10px; font-size: 12px; font-weight: 700; letter-spacing: .02em; white-space: nowrap; }
+    .wie-balk { display: flex; align-items: center; margin-left: auto; }
+    .wie-vak { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin-top: 12px; }
+    .wie-balk .wie-vak { margin-top: 0; }
+    .gesprek { display: grid; grid-template-columns: minmax(0, 1fr); gap: 20px; padding-top: 16px; }
+    @media (max-width: 859px) { .gesprek-zij { order: 2; } }
+    @media (min-width: 860px) { .gesprek { grid-template-columns: 250px minmax(0, 1fr); gap: 28px; } }
+    .gesprek-zij { background: var(--bg); border: 1px solid var(--border); border-radius: 14px; padding: 16px 16px 18px; align-self: start; min-width: 0; }
+    .gesprek-zij h4, .gesprek-kop, .reactie-vorm h4 { font-family: 'Lora', Georgia, serif; font-size: 16px; font-weight: 600; margin: 0; }
+    .gegevens { margin: 12px 0 0; display: grid; gap: 10px; }
+    .gegevens dt { font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--gedempt); }
+    .gegevens dd { margin: 2px 0 0; font-size: 14.5px; line-height: 1.45; overflow-wrap: anywhere; }
+    .gesprek-zij .prio { margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--border); }
+    .gesprek-hoofd { min-width: 0; display: grid; gap: 16px; align-content: start; }
+    .melding-tekst { background: #fff; border: 1px solid var(--border); border-radius: 14px; padding: 16px 18px; min-width: 0; }
+    .melding-tekst h4 { margin: 4px 0 0; font-size: 17px; font-weight: 700; line-height: 1.4; overflow-wrap: anywhere; }
+    .bericht-kop { margin: 0; font-size: 13px; color: var(--gedempt); display: flex; flex-wrap: wrap; align-items: center; gap: 2px 10px; }
+    .bericht-kop strong { color: var(--tekst); font-size: 14.5px; }
+    .bericht-tekst { margin: 8px 0 0; font-size: 15px; line-height: 1.6; white-space: pre-wrap; overflow-wrap: anywhere; }
+    .gesprek-kop { display: flex; align-items: baseline; gap: 10px; margin-top: 4px; padding-top: 14px; border-top: 1px solid var(--border); }
+    .gesprek-kop span { font-family: 'Karla', system-ui, sans-serif; font-size: 13px; font-weight: 500; color: var(--gedempt); }
+    .gesprek-leeg { margin: 0; padding: 16px 18px; border: 1.5px dashed var(--border); border-radius: 14px; color: var(--gedempt); font-size: 14.5px; line-height: 1.55; }
+    .berichten { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+    .bericht { display: grid; grid-template-columns: 34px minmax(0, 1fr); gap: 10px; align-items: start; }
+    .avatar { width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; font-weight: 700; font-size: 15px; background: var(--border); color: var(--tekst); }
+    .bericht-kader { background: #fff; border: 1px solid var(--border); border-radius: 4px 14px 14px 14px; padding: 10px 14px 12px; min-width: 0; box-shadow: 0 1px 2px rgba(35, 29, 24, .04); }
+    .bericht.tes .avatar { background: #DCEFEE; color: #1C5F5B; }
+    .bericht.jamal .avatar { background: var(--oranje-licht); color: var(--bezig-tekst); }
+    .bericht.jamal .bericht-kader { background: #FCF3EC; border-color: #EDD3C2; }
+    .bericht.is-nieuw .bericht-kader { box-shadow: 0 0 0 2px var(--oranje), 0 6px 18px -10px rgba(220, 90, 20, .5); }
+    .gebeurtenis { margin: 0; padding: 8px 14px; border-radius: 10px; background: var(--goed-bg); color: var(--goed-tekst); font-size: 14px; line-height: 1.5; }
+    .reactie-vorm { background: var(--oranje-licht); border-radius: 14px; padding: 16px 18px 18px; min-width: 0; }
+    .reactie-vorm label { margin-top: 12px; font-size: 14px; }
+    .reactie-vorm textarea { min-height: 110px; background: #fff; }
+    .reactie-vorm .schermkeuze { margin-top: 10px; }
+    .reactie-vorm .status-keuze { margin-top: 14px; }
+    .reactie-vorm .prio-groep, .reactie-vorm .wie .keuze span { background: #fff; }
 
     /* Extra run: per klant een vlak, per artikel een regel */
     .extra-klanten { display: grid; gap: 16px; }
@@ -550,6 +590,7 @@
       <div id="paneel-feedback" role="tabpanel" aria-labelledby="tab-feedback" hidden>
         <div class="fb-balk">
           <h2>Meldingen</h2>
+          <div class="wie-balk" id="fbWieBalk"></div>
           <button type="button" class="knop" id="fbNieuwKnop" aria-expanded="false" aria-controls="fb-formulier">Nieuwe feedback</button>
         </div>
 
@@ -1518,8 +1559,6 @@
   function onzeker(r) { return r.status === 0 || r.status >= 500; }
 
   const fbUit = new Set();        // uitgeklapte meldingen (blijft zo bij opnieuw tekenen)
-  let fbNotitie = null;           // het ene openstaande notitieformulier: { id, klant, tekst, bestanden, bestandFout, fout, bezig }
-  const fbAfhandel = new Map();   // concept per melding: { status, reactie, bezig, fout }; bestaat alleen als er iets is aangepast
   const fbPrioBezig = new Set();
   const onthoud = (naam) => { try { return localStorage.getItem(naam) || ''; } catch (e) { return ''; } };
   let fbWie = onthoud('topos_wie');
@@ -1579,156 +1618,236 @@
     return ul;
   }
 
-  function notitieLijst(r) {
-    const ul = maak('ul', 'notities'); ul.setAttribute('aria-label', 'Notities bij ' + ticketNaam(r.id).toLowerCase());
-    r.notities.forEach((n) => {
-      const li = maak('li', 'notitie');
-      li.appendChild(maak('p', 'notitie-kop', ['Notitie van ' + (n.van || 'onbekend'), n.datum].filter(Boolean).join(' · ')));
-      if (n.tekst) li.appendChild(maak('p', 'notitie-tekst', n.tekst));
-      const b = bijlageLijst(n); if (b) li.appendChild(b);
-      ul.appendChild(li);
-    });
-    return ul;
-  }
+  // ---------- Gesprek per ticket ----------
+  const WIE_NAMEN = ['Tes', 'Jamal'];
+  const fbNieuw = new Map();      // per uitgeklapt ticket: hoeveel reacties van de ander nog ongezien waren bij het openen
+  const fbConcept = new Map();    // concept-reactie per ticket: { tekst, bestanden, bestandFout, status, fout, bezig }
 
-  function notitieVorm() {
-    const n = fbNotitie;
-    const vorm = maak('form', 'notitie-vorm'); vorm.noValidate = true;
-    const wieVeld = maak('div', 'veld');
-    const wieLabel = maak('span', 'label', 'Van wie is de notitie?'); wieLabel.id = 'l-wie'; wieVeld.appendChild(wieLabel);
-    const wie = maak('div', 'wie'); wie.setAttribute('role', 'radiogroup'); wie.setAttribute('aria-labelledby', 'l-wie');
-    ['Tes', 'Jamal'].forEach((naam) => {
+  function parseDatum(s) {
+    const m = /(\d{1,2})-(\d{1,2})-(\d{4})(?:\s+(\d{1,2}):(\d{2}))?/.exec(String(s || ''));
+    return m ? new Date(Number(m[3]), Number(m[2]) - 1, Number(m[1]), Number(m[4] || 0), Number(m[5] || 0)).getTime() : null;
+  }
+  // Alle berichten bij een ticket op volgorde: de reacties van Tes en Jamal. De oude losse reactie van Jamal staat er ook tussen.
+  function berichtenVan(r) {
+    const lijst = (Array.isArray(r.notities) ? r.notities : []).map((n) => ({ van: n.van || 'Onbekend', datum: n.datum || '', tekst: n.tekst || '', bron: n }));
+    if (r.reactie && String(r.reactie).trim()) {
+      const t = parseDatum(r.verwerktOp);
+      const oud = { van: 'Jamal', datum: r.verwerktOp || '', tekst: String(r.reactie), bron: null };
+      let i = lijst.length;
+      if (t === null) i = 0;
+      else { i = lijst.findIndex((n) => { const d = parseDatum(n.datum); return d !== null && d > t; }); if (i < 0) i = lijst.length; }
+      lijst.splice(i, 0, oud);
+    }
+    return lijst;
+  }
+  // Wat ongelezen is, houdt de browser per persoon bij: hoeveel reacties van de ander je al zag.
+  function gezienLees() { try { return JSON.parse(localStorage.getItem('topos_gezien') || '{}') || {}; } catch (e) { return {}; } }
+  function gezienSchrijf(g) { try { localStorage.setItem('topos_gezien', JSON.stringify(g)); } catch (e) { /* onthouden is niet essentieel */ } }
+  function vanDeAnder(r) { return berichtenVan(r).filter((b) => WIE_NAMEN.includes(b.van) && b.van !== fbWie).length; }
+  // De eerste keer dat iemand zich meldt telt alles wat er al staat als gelezen.
+  function gezienBasis() {
+    if (!fbWie) return;
+    const g = gezienLees();
+    if (g[fbWie]) return;
+    g[fbWie] = {}; fbRijen.forEach((r) => { g[fbWie][r.id] = vanDeAnder(r); });
+    gezienSchrijf(g);
+  }
+  function ongelezen(r) {
+    if (!fbWie) return 0;
+    const g = gezienLees();
+    const gezien = g[fbWie] && typeof g[fbWie][r.id] === 'number' ? g[fbWie][r.id] : vanDeAnder(r);
+    return Math.max(0, vanDeAnder(r) - gezien);
+  }
+  function markeerGelezen(r) {
+    if (!fbWie) return;
+    const g = gezienLees(); g[fbWie] = g[fbWie] || {}; g[fbWie][r.id] = vanDeAnder(r); gezienSchrijf(g);
+  }
+  function zetWie(naam) {
+    fbWie = naam;
+    try { localStorage.setItem('topos_wie', naam); } catch (e) { /* onthouden is niet essentieel */ }
+    gezienBasis(); fbNieuw.clear(); renderFeedback();
+  }
+  function wieKiezer(labelTekst, idLabel, uit) {
+    const vak = maak('div', 'wie-vak');
+    const label = maak('span', 'prio-label', labelTekst); label.id = idLabel; vak.appendChild(label);
+    const wie = maak('div', 'wie'); wie.setAttribute('role', 'radiogroup'); wie.setAttribute('aria-labelledby', idLabel);
+    WIE_NAMEN.forEach((naam) => {
       const l = maak('label', 'keuze');
-      const i = document.createElement('input'); i.type = 'radio'; i.name = 'notitieWie'; i.value = naam; i.checked = fbWie === naam; i.disabled = n.bezig;
-      i.addEventListener('change', () => { fbWie = naam; try { localStorage.setItem('topos_wie', naam); } catch (e) { /* onthouden is niet essentieel */ } });
+      const i = document.createElement('input'); i.type = 'radio'; i.name = idLabel; i.value = naam; i.checked = fbWie === naam; i.disabled = !!uit;
+      i.addEventListener('change', () => zetWie(naam));
       l.appendChild(i); l.appendChild(maak('span', '', naam)); wie.appendChild(l);
     });
-    wieVeld.appendChild(wie); vorm.appendChild(wieVeld);
-
-    const tekstVeld = maak('div', 'veld');
-    const label = maak('label', '', 'Wat wil je toevoegen?'); label.htmlFor = 'notitieTekst'; tekstVeld.appendChild(label);
-    const ta = document.createElement('textarea'); ta.id = 'notitieTekst'; ta.maxLength = 5000; ta.value = n.tekst; ta.disabled = n.bezig;
-    ta.addEventListener('input', () => { n.tekst = ta.value; });
-    tekstVeld.appendChild(ta); vorm.appendChild(tekstVeld);
-
-    const bestandVeld = maak('div', 'veld');
-    bestandVeld.appendChild(bestandKiezer(n, renderFeedback, n.bezig));
-    vorm.appendChild(bestandVeld);
-
-    if (n.fout) { const p = maak('p', 'melding fout', n.fout); p.setAttribute('role', 'alert'); vorm.appendChild(p); }
-    const knoppen = maak('div', 'notitie-knoppen');
-    const ok = maak('button', 'knop', n.bezig ? 'Opslaan…' : 'Notitie opslaan'); ok.type = 'submit'; ok.disabled = n.bezig;
-    const nee = maak('button', 'tekstknop', 'Annuleren'); nee.type = 'button'; nee.disabled = n.bezig;
-    nee.addEventListener('click', () => { fbNotitie = null; renderFeedback(); });
-    knoppen.appendChild(ok); knoppen.appendChild(nee); vorm.appendChild(knoppen);
-    vorm.addEventListener('submit', (e) => { e.preventDefault(); bewaarNotitie(); });
-    return vorm;
+    vak.appendChild(wie);
+    return vak;
   }
 
-  async function bewaarNotitie() {
-    const n = fbNotitie;
-    if (!n || n.bezig) return;
-    const tekst = n.tekst.trim();
-    n.fout = !fbWie ? 'Kies eerst van wie de notitie is.' : tekst.length < 2 && !n.bestanden.length ? 'Schrijf eerst je notitie of voeg een bestand toe.' : '';
-    if (n.fout) { renderFeedback(); return; }
-    const body = { actie: 'feedback_notitie', klant: n.klant, id: n.id, van: fbWie, notitie: tekst };
-    n.bezig = true; renderFeedback();
-    if (n.bestanden.length) {
-      try { body.bijlagen = await leesBijlagen(n.bestanden); }
-      catch (err) { n.bezig = false; n.fout = err.message; renderFeedback(); return; }
-    }
-    const r = await api(body);
-    if (r.status === 401) { n.bezig = false; toonInlog('Je sessie is verlopen. Log opnieuw in.'); return; }
-    if (r.status === 200 && r.data.ok) {
-      if (fbNotitie === n) fbNotitie = null;
-      await ververFeedback();
-      if (misluktTekst(r)) zetFout($('fbLijstFout'), 'De notitie is opgeslagen.' + misluktTekst(r));
-      return;
-    }
-    if (onzeker(r)) await ververFeedback();
-    n.bezig = false;
-    n.fout = onzeker(r) ? 'Er kwam geen bevestiging terug. Kijk eerst of je notitie er al staat voordat je opnieuw opslaat.' : (r.data.bericht || 'Opslaan is niet gelukt. Probeer het zo opnieuw.');
-    renderFeedback();
+  function bericht(b, nieuw) {
+    const naam = WIE_NAMEN.includes(b.van) ? b.van.toLowerCase() : 'onbekend';
+    const li = maak('li', 'bericht ' + naam + (nieuw ? ' is-nieuw' : ''));
+    li.appendChild(maak('span', 'avatar', (b.van || '?').slice(0, 1).toUpperCase()));
+    const kader = maak('div', 'bericht-kader');
+    const kop = maak('p', 'bericht-kop');
+    kop.appendChild(maak('strong', '', b.van));
+    if (b.datum) kop.appendChild(maak('span', '', b.datum));
+    if (nieuw) kop.appendChild(maak('span', 'nieuw-label', 'Nieuw'));
+    kader.appendChild(kop);
+    if (b.tekst) kader.appendChild(maak('p', 'bericht-tekst', b.tekst));
+    if (b.bron) { const bl = bijlageLijst(b.bron); if (bl) kader.appendChild(bl); }
+    li.appendChild(kader);
+    return li;
   }
 
-  // Afhandelen: status kiezen en een reactie schrijven over wat er is gedaan.
-  function afhandelBlok(r) {
+  function reactieConcept(r) {
+    let c = fbConcept.get(r.id);
+    if (!c) { c = { tekst: '', bestanden: [], bestandFout: '', status: feedbackStatus(r.status)[1], fout: '', bezig: false }; fbConcept.set(r.id, c); }
+    return c;
+  }
+  function reactieVorm(r) {
     const nu = feedbackStatus(r.status)[1];
-    const concept = fbAfhandel.get(r.id);
-    const c = concept || { status: nu, reactie: r.reactie || '', bezig: false, fout: '' };
-    const wijzig = () => { if (!fbAfhandel.has(r.id)) fbAfhandel.set(r.id, c); return c; };
-    const vorm = maak('form', 'afhandelen'); vorm.noValidate = true;
-    vorm.appendChild(maak('h4', '', 'Afhandelen'));
-    vorm.appendChild(knoppenKeuze('Status', 'Status van ' + ticketNaam(r.id).toLowerCase(), STATUS_NAMEN, c.status,
-      (s) => { wijzig().status = s; c.fout = ''; renderFeedback(); focusOp('status:' + r.id + ':' + s); }, c.bezig, 'status:' + r.id));
-    const label = maak('label', '', 'Wat is er gedaan of gefixt?'); label.htmlFor = 'reactie-' + r.id; vorm.appendChild(label);
-    const ta = document.createElement('textarea'); ta.id = 'reactie-' + r.id; ta.maxLength = 3000; ta.value = c.reactie; ta.disabled = c.bezig;
-    ta.placeholder = 'Deze reactie komt bij de melding te staan, zodat Tes ziet wat er is gebeurd.';
-    ta.addEventListener('input', () => { wijzig().reactie = ta.value; });
+    const c = reactieConcept(r);
+    const vorm = maak('form', 'reactie-vorm'); vorm.noValidate = true;
+    vorm.appendChild(maak('h4', '', 'Reactie plaatsen'));
+    vorm.appendChild(wieKiezer('Je reageert als', 'wie-' + r.id, c.bezig));
+    const label = maak('label', '', 'Je reactie'); label.htmlFor = 'reactie-' + r.id; vorm.appendChild(label);
+    const ta = document.createElement('textarea'); ta.id = 'reactie-' + r.id; ta.maxLength = 5000; ta.value = c.tekst; ta.disabled = c.bezig;
+    ta.placeholder = fbWie === 'Jamal' ? 'Wat is er gedaan, of wat wil je terugvragen? Tes ziet dit direct bij het ticket.'
+      : fbWie === 'Tes' ? 'Wat wil je vragen of toevoegen? Jamal krijgt hiervan een melding.' : 'Kies hierboven wie je bent en schrijf je reactie.';
+    ta.addEventListener('input', () => { c.tekst = ta.value; });
     vorm.appendChild(ta);
+    vorm.appendChild(bestandKiezer(c, renderFeedback, c.bezig));
+    vorm.appendChild(knoppenKeuze('Status na deze reactie', 'Status van ' + ticketNaam(r.id).toLowerCase(), STATUS_NAMEN, c.status,
+      (s) => { c.status = s; c.fout = ''; renderFeedback(); focusOp('status:' + r.id + ':' + s); }, c.bezig, 'status:' + r.id));
     if (c.fout) { const p = maak('p', 'veldfout', c.fout); p.setAttribute('role', 'alert'); vorm.appendChild(p); }
+    const heeftTekst = c.tekst.trim().length > 0 || c.bestanden.length > 0;
     const knoppen = maak('div', 'notitie-knoppen');
-    const knop = maak('button', 'knop klein', c.bezig ? 'Opslaan…' : c.status === 'Verwerkt' && nu !== 'Verwerkt' ? 'Opslaan en afronden' : 'Opslaan');
+    const knop = maak('button', 'knop klein', c.bezig ? 'Plaatsen…'
+      : !heeftTekst && c.status !== nu ? 'Status opslaan'
+      : c.status === 'Verwerkt' && nu !== 'Verwerkt' ? 'Reactie plaatsen en afronden' : 'Reactie plaatsen');
     knop.type = 'submit'; knop.disabled = c.bezig; knoppen.appendChild(knop);
-    if (concept && !c.bezig) { const weg = maak('button', 'tekstknop', 'Wijziging annuleren'); weg.type = 'button'; weg.addEventListener('click', () => { fbAfhandel.delete(r.id); renderFeedback(); }); knoppen.appendChild(weg); }
-    if (nu === 'Verwerkt' && r.verwerktOp) knoppen.appendChild(maak('span', 'prio-label', 'Verwerkt op ' + r.verwerktOp));
+    if (!c.bezig && (heeftTekst || c.status !== nu)) {
+      const weg = maak('button', 'tekstknop', 'Wissen'); weg.type = 'button';
+      weg.addEventListener('click', () => { fbConcept.delete(r.id); renderFeedback(); }); knoppen.appendChild(weg);
+    }
     vorm.appendChild(knoppen);
-    vorm.addEventListener('submit', (e) => { e.preventDefault(); bewaarStatus(r, wijzig()); });
+    vorm.addEventListener('submit', (e) => { e.preventDefault(); bewaarReactie(r); });
     return vorm;
   }
 
-  async function bewaarStatus(r, c) {
-    if (c.bezig) return;
+  async function bewaarReactie(r) {
+    const c = fbConcept.get(r.id);
+    if (!c || c.bezig) return;
     const id = r.id;
+    const tekst = c.tekst.trim();
     const nu = feedbackStatus(r.status)[1];
-    const body = { actie: 'feedback_status', klant: r.klant, id, status: c.status, reactie: c.reactie.trim() };
-    if (body.status === nu && body.reactie === (r.reactie || '').trim()) { c.fout = 'Er is niets veranderd. Kies een andere status of schrijf een reactie.'; renderFeedback(); return; }
-    c.bezig = true; c.fout = ''; zetFout($('fbLijstFout'), ''); zetFout($('fbMelding'), ''); renderFeedback();
-    const antwoord = await api(body);
-    if (antwoord.status === 401) { c.bezig = false; toonInlog('Je sessie is verlopen. Log opnieuw in.'); return; }
-    if (antwoord.status === 200 && antwoord.data.ok) {
-      fbAfhandel.delete(id);
-      await ververFeedback();
-      zetFout($('fbMelding'), body.status === 'Verwerkt' && nu !== 'Verwerkt' ? id + ' is verwerkt. Je vindt de melding onder Verwerkt.' : id + ' is bijgewerkt.');
-      $('fbMelding').scrollIntoView({ block: 'nearest' });
-      return;
+    const statusWijzigt = c.status !== nu;
+    const heeftBericht = tekst.length > 0 || c.bestanden.length > 0;
+    c.fout = !fbWie ? 'Kies eerst wie je bent.'
+      : !heeftBericht && !statusWijzigt ? 'Schrijf een reactie, voeg een bestand toe of kies een andere status.'
+      : tekst.length === 1 ? 'Schrijf iets meer, dan begrijpt de ander het ook.' : '';
+    if (c.fout) { renderFeedback(); return; }
+    c.bezig = true; zetFout($('fbLijstFout'), ''); zetFout($('fbMelding'), ''); renderFeedback();
+    let mislukt = '';
+    if (heeftBericht) {
+      const body = { actie: 'feedback_notitie', klant: r.klant, id, van: fbWie, notitie: tekst };
+      if (c.bestanden.length) {
+        try { body.bijlagen = await leesBijlagen(c.bestanden); }
+        catch (err) { c.bezig = false; c.fout = err.message; renderFeedback(); return; }
+      }
+      const a = await api(body);
+      if (a.status === 401) { c.bezig = false; toonInlog('Je sessie is verlopen. Log opnieuw in. Je reactie blijft staan.'); return; }
+      if (!(a.status === 200 && a.data.ok)) {
+        if (onzeker(a)) await ververFeedback();
+        c.bezig = false;
+        c.fout = onzeker(a) ? 'Er kwam geen bevestiging terug. Kijk eerst of je reactie er al staat voordat je opnieuw plaatst.' : (a.data.bericht || 'Plaatsen is niet gelukt. Probeer het zo opnieuw.');
+        renderFeedback(); return;
+      }
+      mislukt = misluktTekst(a);
+      c.tekst = ''; c.bestanden = []; c.bestandFout = '';   // staat nu in het gesprek, dus niet dubbel plaatsen bij een nieuwe poging
     }
-    if (onzeker(antwoord)) await ververFeedback();
-    c.bezig = false;
-    c.fout = onzeker(antwoord) ? 'Er kwam geen bevestiging terug. Ververs de lijst en kijk of de wijziging er staat.' : (antwoord.data.bericht || 'Opslaan is niet gelukt. Probeer het zo opnieuw.');
-    renderFeedback();
+    if (statusWijzigt) {
+      const s = await api({ actie: 'feedback_status', klant: r.klant, id, status: c.status, reactie: String(r.reactie || '').trim() });
+      if (s.status === 401) { c.bezig = false; toonInlog('Je sessie is verlopen. Log opnieuw in.'); return; }
+      if (!(s.status === 200 && s.data.ok)) {
+        await ververFeedback();
+        c.bezig = false;
+        c.fout = (heeftBericht ? 'Je reactie staat in het gesprek, maar de status is niet gewijzigd. ' : '') + (onzeker(s) ? 'Er kwam geen bevestiging terug. Kijk of de status klopt.' : (s.data.bericht || 'Probeer het zo opnieuw.'));
+        renderFeedback(); return;
+      }
+    }
+    fbConcept.delete(id);
+    await ververFeedback();
+    zetFout($('fbMelding'), (heeftBericht ? 'Je reactie staat bij ' + ticketNaam(id).toLowerCase() + '.' : ticketNaam(id) + ' is bijgewerkt.') + (statusWijzigt && c.status === 'Verwerkt' ? ' Je vindt het ticket nu onder Verwerkt.' : '') + mislukt);
+    $('fbMelding').scrollIntoView({ block: 'nearest' });
+  }
+
+  function gegeven(dl, naam, waarde) {
+    if (waarde === null || waarde === undefined || waarde === '') return null;
+    const dt = maak('dt', '', naam); const dd = maak('dd');
+    if (typeof waarde === 'string') dd.textContent = waarde; else dd.appendChild(waarde);
+    dl.appendChild(dt); dl.appendChild(dd);
+    return dd;
+  }
+  function zijkant(r) {
+    const zij = maak('aside', 'gesprek-zij'); zij.setAttribute('aria-label', 'Gegevens van ' + ticketNaam(r.id).toLowerCase());
+    zij.appendChild(maak('h4', '', 'Ticketgegevens'));
+    const dl = maak('dl', 'gegevens');
+    gegeven(dl, 'Ticket', ticketNaam(r.id));
+    const st = feedbackStatus(r.status); gegeven(dl, 'Status', maak('span', 'status ' + st[0], st[1]));
+    gegeven(dl, 'Klant', KLANT_NAAM[r.klant] || r.klant);
+    if (r.artikel && r.artikel !== ALGEMEEN) {
+      const l0 = veiligeDocUrl(r.artikelLink);
+      if (l0) { const a = maak('a', 'aanvraag-link', r.artikel); a.href = l0; a.target = '_blank'; a.rel = 'noopener noreferrer'; gegeven(dl, 'Artikel', a); }
+      else gegeven(dl, 'Artikel', r.artikel);
+    } else gegeven(dl, 'Onderwerp', 'Algemeen');
+    gegeven(dl, 'Ingediend op', r.datum);
+    gegeven(dl, 'Behandelaar', 'Jamal');
+    if (st[1] === 'Verwerkt' && r.verwerktOp) gegeven(dl, 'Verwerkt op', r.verwerktOp);
+    const l1 = veiligeDocUrl(r.link);
+    if (l1) { const a = maak('a', 'aanvraag-link', 'Open de link'); a.href = l1; a.target = '_blank'; a.rel = 'noopener noreferrer'; gegeven(dl, 'Link', a); }
+    zij.appendChild(dl);
+    zij.appendChild(knoppenKeuze('Prioriteit', 'Prioriteit van ' + ticketNaam(r.id).toLowerCase(), PRIORITEITEN, prioriteitVan(r), (p) => zetPrioriteit(r, p), fbPrioBezig.has(r.id), 'prio:' + r.id, true));
+    return zij;
   }
 
   function meldingInhoud(r) {
-    const vak = maak('div', 'rij-inhoud'); vak.id = 'inhoud-' + r.id;
-    vak.appendChild(knoppenKeuze('Prioriteit', 'Prioriteit van ' + ticketNaam(r.id).toLowerCase(), PRIORITEITEN, prioriteitVan(r), (p) => zetPrioriteit(r, p), fbPrioBezig.has(r.id), 'prio:' + r.id, true));
-    if (r.uitleg) vak.appendChild(maak('p', 'fb-uitleg', r.uitleg));
-    const links = maak('div', 'fb-links');
-    const maakLink = (href, tekst) => { const a = maak('a', 'aanvraag-link', tekst); a.href = href; a.target = '_blank'; a.rel = 'noopener noreferrer'; links.appendChild(a); };
-    const l0 = veiligeDocUrl(r.artikelLink); if (l0) maakLink(l0, 'Open het artikel');
-    const l1 = veiligeDocUrl(r.link); if (l1) maakLink(l1, 'Open de link');
-    if (links.childNodes.length) vak.appendChild(links);
-    const b = bijlageLijst(r); if (b) vak.appendChild(b);
-    if (r.reactie) {
-      const rb = maak('div', 'fb-reactie'); rb.appendChild(maak('strong', '', 'Reactie van Jamal'));
-      rb.appendChild(document.createTextNode(r.reactie)); vak.appendChild(rb);
+    const vak = maak('div', 'rij-inhoud gesprek'); vak.id = 'inhoud-' + r.id;
+    vak.appendChild(zijkant(r));
+    const hoofd = maak('div', 'gesprek-hoofd');
+    // De melding zelf: waar het gesprek over gaat.
+    const melding = maak('article', 'melding-tekst');
+    melding.appendChild(maak('p', 'bericht-kop', 'Melding · ' + (r.datum || '')));
+    melding.appendChild(maak('h4', '', r.feedback || 'Geen omschrijving'));
+    if (r.uitleg) melding.appendChild(maak('p', 'bericht-tekst', r.uitleg));
+    const b = bijlageLijst(r); if (b) melding.appendChild(b);
+    hoofd.appendChild(melding);
+    // Het gesprek, oudste bovenaan.
+    const berichten = berichtenVan(r);
+    const nieuw = fbNieuw.get(r.id) || 0;
+    const kop = maak('h4', 'gesprek-kop', 'Gesprek');
+    kop.appendChild(maak('span', '', berichten.length === 0 ? 'nog geen reacties' : berichten.length === 1 ? '1 reactie' : berichten.length + ' reacties'));
+    hoofd.appendChild(kop);
+    if (!berichten.length) {
+      hoofd.appendChild(maak('p', 'gesprek-leeg', 'Nog niemand heeft gereageerd. Stel een vraag of laat weten wat er gedaan is. Wat je hier plaatst, ziet de ander bij dit ticket.'));
+    } else {
+      const ol = maak('ol', 'berichten'); ol.setAttribute('aria-label', 'Gesprek bij ' + ticketNaam(r.id).toLowerCase());
+      // De laatste `nieuw` berichten van de ander zijn nieuw sinds je vorige bezoek.
+      const vanAnder = berichten.map((x, i) => (WIE_NAMEN.includes(x.van) && x.van !== fbWie ? i : -1)).filter((i) => i >= 0);
+      const nieuweIndex = new Set(nieuw ? vanAnder.slice(-nieuw) : []);
+      berichten.forEach((x, i) => ol.appendChild(bericht(x, nieuweIndex.has(i))));
+      hoofd.appendChild(ol);
     }
-    if (Array.isArray(r.notities) && r.notities.length) vak.appendChild(notitieLijst(r));
-    if (fbNotitie && fbNotitie.id === r.id) vak.appendChild(notitieVorm());
-    else {
-      const open = maak('button', 'plus notitie-open', '+ Notitie toevoegen'); open.type = 'button';
-      open.setAttribute('aria-label', 'Notitie toevoegen bij ' + ticketNaam(r.id).toLowerCase());
-      open.disabled = !!(fbNotitie && fbNotitie.bezig);
-      open.addEventListener('click', () => { fbNotitie = { id: r.id, klant: r.klant, tekst: '', bestanden: [], bestandFout: '', fout: '', bezig: false }; renderFeedback(); const t = $('notitieTekst'); if (t) t.focus(); });
-      vak.appendChild(open);
+    if (feedbackStatus(r.status)[1] === 'Verwerkt') {
+      hoofd.appendChild(maak('p', 'gebeurtenis', 'Dit ticket is verwerkt' + (r.verwerktOp ? ' op ' + r.verwerktOp : '') + '. Een nieuwe reactie kun je hieronder plaatsen; zet de status terug om het weer te openen.'));
     }
-    vak.appendChild(afhandelBlok(r));
+    hoofd.appendChild(reactieVorm(r));
+    vak.appendChild(hoofd);
     return vak;
   }
 
   function meldingRij(r) {
     const prio = prioriteitVan(r);
     const uit = fbUit.has(r.id);
+    const nieuwAantal = uit ? 0 : ongelezen(r);
     const li = maak('li', 'melding-rij ' + prio.toLowerCase());
     const kop = maak('button', 'rij-kop'); kop.type = 'button';
     kop.setAttribute('aria-expanded', String(uit)); kop.dataset.focus = 'rij:' + r.id;
@@ -1740,16 +1859,25 @@
     meta.appendChild(maak('span', 'prio-tag', prio));
     meta.appendChild(maak('span', '', KLANT_NAAM[r.klant] || r.klant));
     if (r.artikel && r.artikel !== ALGEMEEN) meta.appendChild(maak('span', '', r.artikel));
-    if (r.datum) meta.appendChild(maak('span', '', r.datum));
-    const nn = (r.notities || []).length;
+    const berichten = berichtenVan(r);
+    if (berichten.length) {
+      const laatste = berichten[berichten.length - 1];
+      meta.appendChild(maak('span', '', (berichten.length === 1 ? '1 reactie' : berichten.length + ' reacties') + ' · laatste van ' + laatste.van + (laatste.datum ? ' op ' + laatste.datum.split(' ')[0] : '')));
+    } else if (r.datum) meta.appendChild(maak('span', '', r.datum));
     const nb = bijlagenVan(r).length + (r.notities || []).reduce((t, n) => t + bijlagenVan(n).length, 0);
-    if (nn) meta.appendChild(maak('span', '', nn === 1 ? '1 notitie' : nn + ' notities'));
     if (nb) meta.appendChild(maak('span', '', nb === 1 ? '1 bijlage' : nb + ' bijlagen'));
     links.appendChild(meta); kop.appendChild(links);
+    const rechts = maak('span', 'rij-status');
+    if (nieuwAantal) rechts.appendChild(maak('span', 'nieuw-label', nieuwAantal === 1 ? 'Nieuwe reactie' : nieuwAantal + ' nieuwe reacties'));
     const st = feedbackStatus(r.status);
-    kop.appendChild(maak('span', 'status ' + st[0], st[1]));
+    rechts.appendChild(maak('span', 'status ' + st[0], st[1]));
+    kop.appendChild(rechts);
     const pijl = maak('span', 'pijl'); pijl.setAttribute('aria-hidden', 'true'); kop.appendChild(pijl);
-    kop.addEventListener('click', () => { if (fbUit.has(r.id)) fbUit.delete(r.id); else fbUit.add(r.id); renderFeedback(); focusOp('rij:' + r.id); });
+    kop.addEventListener('click', () => {
+      if (fbUit.has(r.id)) { fbUit.delete(r.id); fbNieuw.delete(r.id); }
+      else { fbUit.add(r.id); fbNieuw.set(r.id, ongelezen(r)); markeerGelezen(r); }
+      renderFeedback(); focusOp('rij:' + r.id);
+    });
     li.appendChild(kop);
     if (uit) li.appendChild(meldingInhoud(r));
     return li;
@@ -1795,6 +1923,7 @@
     const open = aantalOpen(fbRijen);
     $('fb-tel').hidden = open === 0; $('fb-tel').textContent = String(open);
     renderFilters();
+    const wb = $('fbWieBalk'); wb.textContent = ''; wb.appendChild(wieKiezer('Je kijkt mee als', 'wie-balk-label', false));
     const rijen = filterFeedback(fbRijen, fbFilter.status, fbFilter);
     if (!rijen.length) {
       const gefilterd = fbFilter.prioriteit || fbFilter.klant || fbFilter.zoek.trim();
@@ -1823,7 +1952,7 @@
   async function ververFeedback() {
     const r = await api({ actie: 'feedback_lijst' });
     if (r.status === 401) { toonInlog('Je sessie is verlopen. Log opnieuw in.'); return; }
-    if (r.status === 200) { fbRijen = Array.isArray(r.data.feedback) ? r.data.feedback : []; renderFeedback(); }
+    if (r.status === 200) { fbRijen = Array.isArray(r.data.feedback) ? r.data.feedback : []; gezienBasis(); renderFeedback(); }
     else zetFout($('fbLijstFout'), r.data.bericht || 'De lijst kon niet worden geladen.');
   }
   $('fbVerversen').addEventListener('click', () => { zetFout($('fbLijstFout'), ''); zetFout($('fbMelding'), ''); ververFeedback(); });
