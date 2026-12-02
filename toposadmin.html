@@ -774,7 +774,7 @@
     return x && x.schermafbeelding ? [{ naam: 'Schermafbeelding', url: x.schermafbeelding }].concat(uit) : uit;
   }
   // Controle op gekozen bestanden (name en size), voordat ze worden ingelezen. Leeg antwoord = in orde.
-  const BIJLAGE_EXT = ['pdf', 'doc', 'docx', 'xls', 'xlsx', 'ppt', 'pptx', 'odt', 'ods', 'odp', 'pages', 'numbers', 'key', 'rtf', 'txt', 'md', 'csv', 'json', 'html', 'htm',
+  const BIJLAGE_EXT = ['pdf', 'doc', 'docx', 'xls', 'xlsx', 'ppt', 'pptx', 'odt', 'ods', 'odp', 'pages', 'numbers', 'key', 'rtf', 'txt', 'md', 'csv', 'json', 'html', 'htm', 'js', 'mjs', 'ts', 'css', 'xml', 'yaml', 'yml', 'tsv', 'log', 'sql', 'py',
     'png', 'jpg', 'jpeg', 'gif', 'webp', 'heic', 'svg', 'eml', 'msg', 'zip', 'mp4', 'mov'];
   const BIJLAGE_MAX_AANTAL = 5;
   const BIJLAGE_MAX_BYTES = 3 * 1024 * 1024;

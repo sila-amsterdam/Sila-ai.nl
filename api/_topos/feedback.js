@@ -19,6 +19,7 @@ const BIJLAGE_TYPES = {
   odt: 'application/vnd.oasis.opendocument.text', ods: 'application/vnd.oasis.opendocument.spreadsheet', odp: 'application/vnd.oasis.opendocument.presentation',
   pages: 'application/vnd.apple.pages', numbers: 'application/vnd.apple.numbers', key: 'application/vnd.apple.keynote',
   rtf: 'application/rtf', txt: 'text/plain', md: 'text/markdown', csv: 'text/csv', json: 'application/json', html: 'text/html', htm: 'text/html',
+  js: 'text/javascript', mjs: 'text/javascript', ts: 'text/plain', css: 'text/css', xml: 'application/xml', yaml: 'text/plain', yml: 'text/plain', tsv: 'text/tab-separated-values', log: 'text/plain', sql: 'text/plain', py: 'text/plain',
   png: 'image/png', jpg: 'image/jpeg', jpeg: 'image/jpeg', gif: 'image/gif', webp: 'image/webp', heic: 'image/heic', svg: 'image/svg+xml',
   eml: 'message/rfc822', msg: 'application/vnd.ms-outlook', zip: 'application/zip', mp4: 'video/mp4', mov: 'video/quicktime'
 };
