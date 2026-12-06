@@ -152,7 +152,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Karla:wght@300;400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Karla:wght@300;400;500;600;700&family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..900,0..100,0..1;1,9..144,300..900,0..100,0..1&family=Caveat:wght@500..700&display=swap" rel="stylesheet" />
 
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
@@ -161,7 +161,7 @@
         extend: {
           fontFamily: {
             sans:    ['Karla', 'system-ui', 'sans-serif'],
-            display: ['Lora', 'Georgia', 'serif'],
+            display: ['Fraunces', 'Georgia', 'serif'],
           },
         },
       },
@@ -225,7 +225,7 @@
     @media (max-width: 540px) { .top-bar { padding: 0.65rem 1.125rem; } }
 
     .top-bar-logo {
-      font-family: 'Lora', Georgia, serif;
+      font-family: 'Fraunces', Georgia, serif;
       font-size: 1.375rem;
       font-weight: 600;
       color: var(--fg);
@@ -447,7 +447,7 @@
     .service-switch a:hover svg { transform: translateX(2px); }
 
     .hero-title {
-      font-family: 'Lora', Georgia, serif;
+      font-family: 'Fraunces', Georgia, serif;
       font-size: clamp(2.6rem, 6vw, 4.5rem);
       font-weight: 600;
       line-height: 1.08;
@@ -527,7 +527,7 @@
     }
 
     .section-title {
-      font-family: 'Lora', Georgia, serif;
+      font-family: 'Fraunces', Georgia, serif;
       font-size: clamp(1.8rem, 3.5vw, 2.75rem);
       font-weight: 600;
       line-height: 1.15;
@@ -624,7 +624,7 @@
     }
 
     .session-title {
-      font-family: 'Lora', Georgia, serif;
+      font-family: 'Fraunces', Georgia, serif;
       font-size: 1.5rem;
       font-weight: 600;
       letter-spacing: -0.018em;
@@ -698,7 +698,7 @@
       margin-bottom: 0.1rem;
     }
     .session-price-amount {
-      font-family: 'Lora', Georgia, serif;
+      font-family: 'Fraunces', Georgia, serif;
       font-size: 1.625rem;
       font-weight: 600;
       color: var(--fg);
@@ -817,7 +817,7 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      font-family: 'Lora', Georgia, serif;
+      font-family: 'Fraunces', Georgia, serif;
       font-size: 0.95rem;
       font-weight: 600;
       color: var(--primary);
@@ -842,7 +842,7 @@
     }
 
     .process-step-name {
-      font-family: 'Lora', Georgia, serif;
+      font-family: 'Fraunces', Georgia, serif;
       font-size: 1.0625rem;
       font-weight: 600;
       color: var(--fg);
@@ -883,7 +883,7 @@
     }
 
     .cta-title {
-      font-family: 'Lora', Georgia, serif;
+      font-family: 'Fraunces', Georgia, serif;
       font-size: clamp(1.9rem, 4vw, 3rem);
       font-weight: 600;
       letter-spacing: -0.022em;
@@ -1060,7 +1060,7 @@
     .faq-section { padding: 4.5rem 0 5.5rem; }
     .faq-wrap { max-width: 760px; margin: 0 auto; padding: 0 1.5rem; }
     .faq-header { text-align: center; }
-    .faq-title { font-family: 'Lora', Georgia, serif; font-size: clamp(1.65rem, 4vw, 2.35rem); font-weight: 600; letter-spacing: -0.022em; margin: 0 0 0.75rem; }
+    .faq-title { font-family: 'Fraunces', Georgia, serif; font-size: clamp(1.65rem, 4vw, 2.35rem); font-weight: 600; letter-spacing: -0.022em; margin: 0 0 0.75rem; }
     .faq-subtitle { color: var(--muted); font-size: 1rem; line-height: 1.7; margin: 0 auto; max-width: 560px; }
     .faq-list { margin-top: 2.25rem; display: flex; flex-direction: column; gap: 0.875rem; }
     .faq-item { background: var(--card); border: 1px solid var(--border); border-radius: 14px; }
@@ -1075,6 +1075,30 @@
     .faq-answer { padding: 0 1.375rem 1.25rem; }
     .faq-answer p { margin: 0; color: var(--muted); font-size: 0.9375rem; line-height: 1.7; }
   </style>
+<style id="sila-type">
+  /* Lettertype: Fraunces (zacht en eigenwijs) voor koppen, Caveat voor één handgeschreven woord, Karla voor tekst */
+  html{font-variation-settings:'SOFT' 100,'WONK' 1}
+  h1 em:not(#typing-target),h2 em,.section-title em,.cta-title em,.page-hero em{font-family:'Caveat','Fraunces',cursive;font-style:normal;font-weight:700;font-size:1.2em;letter-spacing:0;line-height:.9}
+</style>
+<style id="sf-css">
+.sf{background:hsl(20,8%,10%);color:hsl(20,10%,50%);padding:3.75rem 0 6rem;font-family:'Karla',system-ui,sans-serif;line-height:1.6}
+.sf *{box-sizing:border-box}
+.sf-wrap{max-width:1120px;margin:0 auto;padding:0 1.5rem}
+.sf-grid{display:grid;grid-template-columns:1fr;gap:2.25rem;padding-bottom:2.25rem;border-bottom:1px solid hsl(20,8%,18%)}
+@media(min-width:600px){.sf-grid{grid-template-columns:2fr 1fr 1fr}}
+@media(min-width:768px){.sf-grid{grid-template-columns:2fr 1fr 1fr 1fr}}
+.sf-logo{font-family:'Fraunces',Georgia,serif;font-size:1.25rem;font-weight:600;color:hsl(20,14%,80%);letter-spacing:-.02em;margin:0 0 .875rem}
+.sf-tag{font-size:.855rem;line-height:1.65;max-width:230px;color:hsl(20,12%,48%);margin:0}
+.sf-h{font-size:.78rem;font-weight:600;color:hsl(20,12%,72%);letter-spacing:.06em;text-transform:uppercase;margin:0 0 .875rem}
+.sf-ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.55rem}
+.sf-ul a{font-size:.855rem;color:hsl(20,12%,56%);text-decoration:none;transition:color .2s}
+.sf-ul a:hover{color:hsl(20,14%,86%)}
+.sf-ul a:focus-visible{outline:2px solid hsl(16,82%,54%);outline-offset:3px;border-radius:2px}
+.sf-ul a:active{color:#fff}
+.sf-bottom{padding-top:1.375rem}
+.sf-copy{font-size:.77rem;color:hsl(20,8%,40%);margin:0}
+</style>
+<link rel="stylesheet" href="assets/sv-hero.css">
 </head>
 <body>
 
@@ -1094,29 +1118,65 @@
   </header>
 
   <!-- ── Hero ─────────────────────────────────────────── -->
-  <section class="hero">
-    <div class="wrap">
-      <div class="hero-inner">
-        <div class="hero-label">
-          <span class="hero-label-line"></span>
-          <span data-i18n="hero.label">Consultancy</span>
-        </div>
-        <div class="service-switch" aria-label="Andere diensten van Sila">
-          <a href="educatie.html"><span data-i18n="switch.edu">Educatie</span> <svg width="11" height="11" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
-          <a href="implementatie.html"><span data-i18n="switch.impl">Implementatie</span> <svg width="11" height="11" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
-        </div>
-        <h1 class="hero-title">
+  <!--SV-HERO-->
+  <section class="sv-hero" aria-label="Advies, hero">
+    <div class="sv-wrap">
+      <div class="sv-copy">
+        <nav class="service-switch" aria-label="Andere diensten van Sila">
+          <a href="educatie.html"><span data-i18n="switch.edu">Educatie</span> <svg width="11" height="11" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a><a href="implementatie.html"><span data-i18n="switch.impl">Implementatie</span> <svg width="11" height="11" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a><a href="beheer.html"><span data-nl="Beheer" data-en="Management">Beheer</span> <svg width="11" height="11" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+        </nav>
+        <h1 class="sv-title">
           <span class="sr-only" data-i18n="hero.sr">AI Consultancy Nederland: Strategisch AI-advies voor MKB</span>
           <span aria-hidden="true" data-i18n-html="hero.title">Strategisch advies<br>voor jouw <em>AI-reis</em></span>
         </h1>
-        <p class="hero-body" data-i18n="hero.body">
-          Geen vage beloftes, maar concrete stappen. We analyseren jouw situatie
-          en helpen je een heldere koers te varen in het AI-landschap.
-        </p>
+        <p class="sv-lead" data-i18n="hero.body">Geen vage beloftes, maar concrete stappen. We analyseren jouw situatie en helpen je een heldere koers te varen in het AI-landschap.</p>
       </div>
+      <figure class="sv-art"><svg viewBox="0 0 560 470" aria-hidden="true" focusable="false"><defs>
+  <filter id="svw" x="-20%" y="-20%" width="140%" height="140%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.016" numOctaves="2" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="3.4"/></filter>
+  <pattern id="svdots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#D9C9B8"/></pattern>
+  <pattern id="svgrid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#E6D8C8" stroke-width="1.2"/></pattern>
+</defs>
+  <g class="par" data-par="0.03">
+    <g filter="url(#svw)"><rect x="14" y="24" width="532" height="424" rx="30" fill="#FFFDF9" class="ink"/></g>
+    <rect x="14" y="24" width="532" height="424" rx="30" fill="url(#svdots)" opacity=".8"/>
+  </g>
+  <g class="par" data-par="0.06">
+    <g class="pop" style="--d:0.15s;--dy:14px">
+      <g filter="url(#svw)"><rect x="36" y="108" width="132" height="58" rx="15" fill="#fff" class="ink"/></g>
+      <text x="102" y="145" font-size="27" text-anchor="middle" data-nl="Aanvraag" data-en="Request">Aanvraag</text></g><g class="pop" style="--d:0.31s;--dy:14px">
+      <g filter="url(#svw)"><rect x="214" y="108" width="132" height="58" rx="15" fill="#fff" class="ink"/></g>
+      <text x="280" y="145" font-size="27" text-anchor="middle" data-nl="Offerte" data-en="Quote">Offerte</text></g><g class="pop" style="--d:0.47s;--dy:14px">
+      <g filter="url(#svw)"><rect x="392" y="108" width="132" height="58" rx="15" fill="#fff" class="ink"/></g>
+      <text x="458" y="145" font-size="27" text-anchor="middle" data-nl="Planning" data-en="Planning">Planning</text></g><g class="pop" style="--d:0.63s;--dy:14px">
+      <g filter="url(#svw)"><rect x="392" y="236" width="132" height="58" rx="15" fill="#fff" class="ink"/></g>
+      <text x="458" y="273" font-size="27" text-anchor="middle" data-nl="Uitvoering" data-en="Delivery">Uitvoering</text></g><g class="pop" style="--d:0.79s;--dy:14px">
+      <g filter="url(#svw)"><rect x="214" y="236" width="132" height="58" rx="15" fill="#fff" class="ink"/></g>
+      <text x="280" y="273" font-size="27" text-anchor="middle" data-nl="Factuur" data-en="Invoice">Factuur</text></g><g class="pop" style="--d:0.95s;--dy:14px">
+      <g filter="url(#svw)"><rect x="36" y="236" width="132" height="58" rx="15" fill="#fff" class="ink"/></g>
+      <text x="102" y="273" font-size="27" text-anchor="middle" data-nl="Opvolging" data-en="Follow-up">Opvolging</text></g>
+    <g class="pop" style="--d:1.0s;--dy:0px"><g filter="url(#svw)"><path d="M172 137H210" class="ink"/><path d="M202 129L212 137L202 145" class="ink"/></g></g><g class="pop" style="--d:1.1s;--dy:0px"><g filter="url(#svw)"><path d="M350 137H388" class="ink"/><path d="M380 129L390 137L380 145" class="ink"/></g></g><g class="pop" style="--d:1.2s;--dy:0px"><g filter="url(#svw)"><path d="M458 168V232" class="ink"/><path d="M450 224L458 234L466 224" class="ink"/></g></g><g class="pop" style="--d:1.3s;--dy:0px"><g filter="url(#svw)"><path d="M390 265H352" class="ink"/><path d="M360 257L350 265L360 273" class="ink"/></g></g><g class="pop" style="--d:1.4s;--dy:0px"><g filter="url(#svw)"><path d="M212 265H174" class="ink"/><path d="M182 257L172 265L182 273" class="ink"/></g></g>
+  </g>
+  <g class="par" data-par="0.09">
+    <g class="ring" style="--d:2.0s"><g class="pulse" style="--d:2.6s"><ellipse cx="280" cy="137" rx="94" ry="46" class="ink or" stroke-width="3"/></g></g>
+    <g class="ring" style="--d:2.6s"><ellipse cx="280" cy="265" rx="94" ry="46" class="ink or" stroke-width="3"/></g>
+    <g class="ring" style="--d:3.1s"><ellipse cx="102" cy="265" rx="94" ry="46" class="ink or" stroke-width="3"/></g>
+    <g class="pop" style="--d:2.3s;--dy:8px">
+      <text x="212" y="76" font-size="31" style="fill:#DC5A14" font-weight="700" data-nl="hier begin je" data-en="start here">hier begin je</text>
+      <path d="M300 84 C 312 90, 316 98, 308 108" class="ink or" stroke-width="2.6"/><path d="M302 104L308 110L314 102" class="ink or" stroke-width="2.6"/>
+    </g>
+    <g class="pop" style="--d:3.4s;--dy:8px">
+      <text x="40" y="364" font-size="28" style="fill:#DC5A14" data-nl="dit doe je elke week opnieuw" data-en="you redo this every week">dit doe je elke week opnieuw</text>
+      <path d="M180 346 C 172 332, 160 322, 146 316" class="ink or" stroke-width="2.6"/><path d="M156 322L145 315L147 328" class="ink or" stroke-width="2.6"/>
+    </g>
+    <g class="pop" style="--d:3.7s;--dy:8px">
+      <text x="330" y="404" font-size="28" style="fill:#DC5A14" data-nl="en hier ook" data-en="and here too">en hier ook</text>
+      <path d="M336 392 C 318 384, 308 366, 306 336" class="ink or" stroke-width="2.6"/><path d="M298 344L306 332L314 344" class="ink or" stroke-width="2.6"/>
+    </g>
+  </g>
+</svg></figure>
     </div>
-
   </section>
+<!--/SV-HERO-->
 
   <!-- ── Sessions ─────────────────────────────────────── -->
   <section class="sessions-section">
@@ -1138,10 +1198,8 @@
             <svg width="10" height="10" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><circle cx="8" cy="8" r="6"/><path d="M8 5v3l2 2"/></svg>
             <span data-i18n="card1.duration">2–3 uur</span>
           </div>
-          <h3 class="session-title" data-i18n="card1.title">AI Bedrijfsonderzoek (Audit)</h3>
-          <p class="session-body" data-i18n="card1.body">
-            Een grondige analyse van jouw huidige processen en waar AI waarde kan toevoegen. Je ontvangt een helder rapport met concrete aanbevelingen.
-          </p>
+          <h3 class="session-title" data-i18n="card1.title">AI-check van jouw werk</h3>
+          <p class="session-body" data-i18n="card1.body">In 2 à 3 uur lopen we samen door jouw werkweek en kijken we waar AI je tijd bespaart. Je krijgt een kort, helder plan met wat je als eerste doet. Voor ondernemers, zzp'ers en makers.</p>
           <ul class="session-features">
             <li class="session-feature">
               <span class="feature-check">
@@ -1149,7 +1207,7 @@
                   <path d="M2 6l3 3 5-5"/>
                 </svg>
               </span>
-              <span data-i18n="card1.f1">Procesanalyse</span>
+              <span data-i18n="card1.f1">Jouw werkweek in kaart</span>
             </li>
             <li class="session-feature">
               <span class="feature-check">
@@ -1157,7 +1215,7 @@
                   <path d="M2 6l3 3 5-5"/>
                 </svg>
               </span>
-              <span data-i18n="card1.f2">AI-kansen identificatie</span>
+              <span data-i18n="card1.f2">Waar AI je helpt</span>
             </li>
             <li class="session-feature">
               <span class="feature-check">
@@ -1165,7 +1223,7 @@
                   <path d="M2 6l3 3 5-5"/>
                 </svg>
               </span>
-              <span data-i18n="card1.f3">Prioriteitenlijst</span>
+              <span data-i18n="card1.f3">Wat je als eerste doet</span>
             </li>
             <li class="session-feature">
               <span class="feature-check">
@@ -1173,7 +1231,7 @@
                   <path d="M2 6l3 3 5-5"/>
                 </svg>
               </span>
-              <span data-i18n="card1.f4">Actieplan</span>
+              <span data-i18n="card1.f4">Kort actieplan</span>
             </li>
           </ul>
           <div class="session-footer" style="justify-content:flex-end;">
@@ -1364,7 +1422,7 @@
           <span class="section-label-dot"></span>
           <span data-i18n="faq.label">Vragen &amp; antwoorden</span>
         </div>
-        <h2 class="faq-title" data-i18n="faq.title">Veelgestelde vragen over AI consultancy</h2>
+        <h2 class="faq-title" data-i18n="faq.title">Veelgestelde vragen over AI-advies</h2>
         <p class="faq-subtitle" data-i18n="faq.subtitle">Antwoorden op de vragen die MKB-leiders ons het vaakst stellen.</p>
       </div>
       <div class="faq-list">
@@ -1377,16 +1435,16 @@
           <div class="faq-answer"><p data-i18n="faq.a2">Een AI-audit is een eenmalige doorlichting van jouw organisatie op AI-kansen en risico's. Je ontvangt een helder rapport met concrete aanbevelingen waarmee je direct aan de slag kunt.</p></div>
         </details>
         <details class="faq-item">
-          <summary><span data-i18n="faq.q3">Wat kost AI-consultancy bij Sila?</span><svg class="faq-chevron" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6l4 4 4-4"/></svg></summary>
-          <div class="faq-answer"><p data-i18n="faq.a3">Consultancytrajecten zijn op maat geprijsd, van een eenmalige AI-audit tot een maandelijkse sparringpartner. Neem contact op voor een persoonlijk voorstel.</p></div>
+          <summary><span data-i18n="faq.q3">Wat kost AI-advies bij Sila?</span><svg class="faq-chevron" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6l4 4 4-4"/></svg></summary>
+          <div class="faq-answer"><p data-i18n="faq.a3">Adviestrajecten zijn op maat geprijsd, van een eenmalige AI-check tot een maandelijkse sparringpartner. Neem contact op voor een persoonlijk voorstel.</p></div>
         </details>
         <details class="faq-item">
-          <summary><span data-i18n="faq.q4">Wat is het verschil tussen AI-consultancy en AI-implementatie?</span><svg class="faq-chevron" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6l4 4 4-4"/></svg></summary>
-          <div class="faq-answer"><p data-i18n="faq.a4">Consultancy is strategisch advies: waar liggen kansen en hoe pak je het aan? Implementatie is de uitvoering: chatbots bouwen, workflows automatiseren en AI-tools integreren. Sila biedt beide en begeleidt je van advies tot werkende oplossing.</p></div>
+          <summary><span data-i18n="faq.q4">Wat is het verschil tussen AI-advies en AI-implementatie?</span><svg class="faq-chevron" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6l4 4 4-4"/></svg></summary>
+          <div class="faq-answer"><p data-i18n="faq.a4">Advies is strategisch: waar liggen kansen en hoe pak je het aan? Implementatie is de uitvoering: websites en automatiseringen bouwen en AI-tools koppelen. Sila biedt beide en begeleidt je van advies tot werkende oplossing.</p></div>
         </details>
         <details class="faq-item">
           <summary><span data-i18n="faq.q5">Hoe verschilt Sila van andere AI-bureaus?</span><svg class="faq-chevron" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6l4 4 4-4"/></svg></summary>
-          <div class="faq-answer"><p data-i18n="faq.a5">Sila is geen groot consultancybureau en geen generieke cursusaanbieder. Sila werkt persoonlijk, menselijk en op het tempo van jouw organisatie: strategisch en praktisch, zonder jargon.</p></div>
+          <div class="faq-answer"><p data-i18n="faq.a5">Sila is geen groot adviesbureau en geen generieke cursusaanbieder. Sila werkt persoonlijk, menselijk en op het tempo van jouw organisatie: strategisch en praktisch, zonder jargon.</p></div>
         </details>
       </div>
     </div>
@@ -1441,7 +1499,7 @@
     <a href="index.html#diensten"    class="nav-link mob-hide" data-i18n="nav.services">Diensten</a>
     <a href="over-ons.html"          class="nav-link mob-hide" data-i18n="nav.about">Over ons</a>
     <a href="index.html#referenties" class="nav-link mob-hide" data-i18n="nav.refs">Referenties</a>
-    <a href="kennisbank/" class="nav-link mob-hide" data-i18n="nav.kennisbank">Kennisbank</a>
+    <a href="kennisbank/" class="nav-link mob-hide" data-i18n="nav.kennisbank">Artikelen</a>
     <a href="index.html#nieuwsbrief" class="nav-link mob-hide" data-i18n="nav.newsletter">Nieuwsbrief</a>
     <button class="mob-menu-btn" id="mob-menu-btn" aria-label="Menu openen" aria-expanded="false">
       <svg width="18" height="14" viewBox="0 0 18 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="0" y1="1" x2="18" y2="1"/><line x1="0" y1="7" x2="18" y2="7"/><line x1="0" y1="13" x2="18" y2="13"/></svg>
@@ -1452,7 +1510,7 @@
     <a href="index.html#diensten" data-i18n="nav.services">Diensten</a>
     <a href="over-ons.html" data-i18n="nav.about">Over ons</a>
     <a href="index.html#referenties" data-i18n="nav.refs">Referenties</a>
-    <a href="kennisbank/" data-i18n="nav.kennisbank">Kennisbank</a>
+    <a href="kennisbank/" data-i18n="nav.kennisbank">Artikelen</a>
     <a href="index.html#nieuwsbrief" data-i18n="nav.newsletter">Nieuwsbrief</a>
   </nav>
 
@@ -1461,31 +1519,31 @@
 const T_CONS = {
   nl: {
     'back': 'Terug',
-    'nav.services': 'Diensten', 'nav.about': 'Over ons', 'nav.refs': 'Referenties', 'nav.kennisbank': 'Kennisbank', 'nav.newsletter': 'Nieuwsbrief', 'nav.contact': 'Contact',
+    'nav.services': 'Diensten', 'nav.about': 'Over ons', 'nav.refs': 'Referenties', 'nav.kennisbank': 'Artikelen', 'nav.newsletter': 'Nieuwsbrief', 'nav.contact': 'Contact',
     'cons.contact': 'Neem contact op',
     'faq.label': 'Vragen & antwoorden',
-    'faq.title': 'Veelgestelde vragen over AI consultancy',
+    'faq.title': 'Veelgestelde vragen over AI-advies',
     'faq.subtitle': 'Antwoorden op de vragen die MKB-leiders ons het vaakst stellen.',
     'faq.q1': 'Wat doet een AI-consultant voor het MKB?',
     'faq.a1': 'Een AI-consultant analyseert waar AI waarde toevoegt in jouw organisatie en vertaalt dat naar een concrete strategie. Bij Sila betekent dat: kansen in kaart brengen, prioriteiten bepalen en een uitvoerbaar plan opstellen dat past bij jouw team en tempo.',
     'faq.q2': 'Wat is een AI-audit?',
     'faq.a2': 'Een AI-audit is een eenmalige doorlichting van jouw organisatie op AI-kansen en risico\'s. Je ontvangt een helder rapport met concrete aanbevelingen waarmee je direct aan de slag kunt.',
-    'faq.q3': 'Wat kost AI-consultancy bij Sila?',
-    'faq.a3': 'Consultancytrajecten zijn op maat geprijsd, van een eenmalige AI-audit tot een maandelijkse sparringpartner. Neem contact op voor een persoonlijk voorstel.',
-    'faq.q4': 'Wat is het verschil tussen AI-consultancy en AI-implementatie?',
-    'faq.a4': 'Consultancy is strategisch advies: waar liggen kansen en hoe pak je het aan? Implementatie is de uitvoering: chatbots bouwen, workflows automatiseren en AI-tools integreren. Sila biedt beide en begeleidt je van advies tot werkende oplossing.',
+    'faq.q3': 'Wat kost AI-advies bij Sila?',
+    'faq.a3': 'Adviestrajecten zijn op maat geprijsd, van een eenmalige AI-check tot een maandelijkse sparringpartner. Neem contact op voor een persoonlijk voorstel.',
+    'faq.q4': 'Wat is het verschil tussen AI-advies en AI-implementatie?',
+    'faq.a4': 'Advies is strategisch: waar liggen kansen en hoe pak je het aan? Implementatie is de uitvoering: websites en automatiseringen bouwen en AI-tools koppelen. Sila biedt beide en begeleidt je van advies tot werkende oplossing.',
     'faq.q5': 'Hoe verschilt Sila van andere AI-bureaus?',
-    'faq.a5': 'Sila is geen groot consultancybureau en geen generieke cursusaanbieder. Sila werkt persoonlijk, menselijk en op het tempo van jouw organisatie: strategisch en praktisch, zonder jargon.',
+    'faq.a5': 'Sila is geen groot adviesbureau en geen generieke cursusaanbieder. Sila werkt persoonlijk, menselijk en op het tempo van jouw organisatie: strategisch en praktisch, zonder jargon.',
     'chat.greeting': 'Hi! Ik ben Eva. Heb je vragen over Sila, onze diensten of wil je een afspraak inplannen? Stel je vraag gerust, ik help je graag verder!',
     'chat.you': 'Jij', 'chat.error': 'Er ging iets mis. Probeer het later opnieuw.', 'chat.status': 'Online',
     'chat.placeholder': 'Stel een vraag...',
     /* Hero */
-    'hero.label': 'Consultancy',
+    'hero.label': 'Advies',
     'hero.sr': 'AI Consultancy Nederland: Strategisch AI-advies voor MKB',
     'hero.title': 'Strategisch advies<br>voor jouw <em>AI-reis</em>',
     'hero.body': 'Geen vage beloftes, maar concrete stappen. We analyseren jouw situatie en helpen je een heldere koers te varen in het AI-landschap.',
     'switch.edu': 'Educatie',
-    'switch.cons': 'Consultancy',
+    'switch.cons': 'Advies',
     'switch.impl': 'Implementatie',
     /* Sessions section */
     'sessions.label': 'Sessies',
@@ -1493,9 +1551,9 @@ const T_CONS = {
     'sessions.subtitle': 'Kies de sessie die past bij jouw situatie, van een snelle scan tot een langdurig partnerschap.',
     /* Card 1 */
     'card1.duration': '2–3 uur',
-    'card1.title': 'AI Bedrijfsonderzoek (Audit)',
-    'card1.body': 'Een grondige analyse van jouw huidige processen en waar AI waarde kan toevoegen. Je ontvangt een helder rapport met concrete aanbevelingen.',
-    'card1.f1': 'Procesanalyse', 'card1.f2': 'AI-kansen identificatie', 'card1.f3': 'Prioriteitenlijst', 'card1.f4': 'Actieplan',
+    'card1.title': 'AI-check van jouw werk',
+    'card1.body': 'In 2 à 3 uur lopen we samen door jouw werkweek en kijken we waar AI je tijd bespaart. Je krijgt een kort, helder plan met wat je als eerste doet. Voor ondernemers, zzp\'ers en makers.',
+    'card1.f1': 'Jouw werkweek in kaart', 'card1.f2': 'Waar AI je helpt', 'card1.f3': 'Wat je als eerste doet', 'card1.f4': 'Kort actieplan',
     /* Card 2 */
     'card2.duration': 'Halve dag',
     'card2.title': 'Strategiesessie',
@@ -1523,31 +1581,31 @@ const T_CONS = {
   },
   en: {
     'back': 'Back',
-    'nav.services': 'Services', 'nav.about': 'About', 'nav.refs': 'References', 'nav.kennisbank': 'Knowledge base', 'nav.newsletter': 'Newsletter', 'nav.contact': 'Contact',
+    'nav.services': 'Services', 'nav.about': 'About', 'nav.refs': 'References', 'nav.kennisbank': 'Articles', 'nav.newsletter': 'Newsletter', 'nav.contact': 'Contact',
     'cons.contact': 'Contact us',
     'faq.label': 'Questions & answers',
-    'faq.title': 'Frequently asked questions about AI consultancy',
+    'faq.title': 'Frequently asked questions about AI advisory',
     'faq.subtitle': 'Answers to the questions SME leaders ask us most often.',
     'faq.q1': 'What does an AI consultant do for SMEs?',
     'faq.a1': 'An AI consultant analyses where AI adds value in your organisation and translates that into a concrete strategy. At Sila this means: mapping opportunities, setting priorities and creating an actionable plan that fits your team and pace.',
     'faq.q2': 'What is an AI audit?',
     'faq.a2': 'An AI audit is a one-time assessment of your organisation, focused on AI opportunities and risks. You receive a clear report with concrete recommendations you can act on right away.',
-    'faq.q3': 'What does AI consultancy at Sila cost?',
-    'faq.a3': 'Consultancy engagements are priced individually, from a one-time AI audit to a monthly sparring partner. Get in touch for a personal proposal.',
-    'faq.q4': 'What is the difference between AI consultancy and AI implementation?',
-    'faq.a4': 'Consultancy is strategic advice: where are the opportunities and how do you approach them? Implementation is execution: building chatbots, automating workflows and integrating AI tools. Sila offers both and guides you from advice to working solution.',
+    'faq.q3': 'What does AI advisory at Sila cost?',
+    'faq.a3': 'Advisory engagements are priced individually, from a one-time AI check to a monthly sparring partner. Get in touch for a personal proposal.',
+    'faq.q4': 'What is the difference between AI advisory and AI implementation?',
+    'faq.a4': 'Advice is strategic: where are the opportunities and how do you approach them? Implementation is execution: building websites and automations and connecting AI tools. Sila offers both and guides you from advice to a working solution.',
     'faq.q5': 'How is Sila different from other AI agencies?',
-    'faq.a5': 'Sila is not a large consultancy firm and not a generic course provider. Sila works personally, humanly and at the pace of your organisation: strategic and practical, without jargon.',
+    'faq.a5': 'Sila is not a large advisory firm and not a generic course provider. Sila works personally, humanly and at the pace of your organisation: strategic and practical, without jargon.',
     'chat.greeting': 'Hi! I\'m Eva. Do you have questions about Sila, our services, or would you like to schedule an appointment? Feel free to ask, I\'m happy to help!',
     'chat.you': 'You', 'chat.error': 'Something went wrong. Please try again later.', 'chat.status': 'Online',
     'chat.placeholder': 'Ask a question...',
     /* Hero */
-    'hero.label': 'Consultancy',
+    'hero.label': 'Advisory',
     'hero.sr': 'AI Consultancy Netherlands: Strategic AI advisory for SMEs',
     'hero.title': 'Strategic guidance<br>for your <em>AI journey</em>',
     'hero.body': 'No vague promises — just concrete steps. We analyse your situation and help you chart a clear course through the AI landscape.',
     'switch.edu': 'Education',
-    'switch.cons': 'Consultancy',
+    'switch.cons': 'Advisory',
     'switch.impl': 'Implementation',
     /* Sessions section */
     'sessions.label': 'Sessions',
@@ -1555,9 +1613,9 @@ const T_CONS = {
     'sessions.subtitle': 'Choose the session that fits your situation, from a quick scan to a long-term partnership.',
     /* Card 1 */
     'card1.duration': '2–3 hours',
-    'card1.title': 'AI Business Audit',
-    'card1.body': 'A thorough analysis of your current processes and where AI can add value. You receive a clear report with actionable recommendations.',
-    'card1.f1': 'Process analysis', 'card1.f2': 'AI opportunity mapping', 'card1.f3': 'Priority list', 'card1.f4': 'Action plan',
+    'card1.title': 'AI check of your work',
+    'card1.body': 'In 2 to 3 hours we walk through your working week together and look at where AI saves you time. You get a short, clear plan with what to do first. For business owners, freelancers and creators.',
+    'card1.f1': 'Your week mapped out', 'card1.f2': 'Where AI helps', 'card1.f3': 'What to do first', 'card1.f4': 'Short action plan',
     /* Card 2 */
     'card2.duration': 'Half day',
     'card2.title': 'Strategy Session',
@@ -1646,5 +1704,55 @@ function setLang(lang) { applyLang(lang); }
 </script>
 <script src="chatbot-widget.js"></script>
 
+<!--SF-->
+<footer class="sf" id="site-footer" aria-label="Paginavoettekst">
+  <div class="sf-wrap">
+    <div class="sf-grid">
+      <div>
+        <p class="sf-logo">sila</p>
+        <p class="sf-tag"><span data-nl="Jouw AI transformatiepartner. Begeleiding en persoonlijke aandacht op maat." data-en="Your AI transformation partner. Personal guidance tailored to you.">Jouw AI transformatiepartner. Begeleiding en persoonlijke aandacht op maat.</span></p>
+      </div>
+      <div>
+        <p class="sf-h"><span data-nl="Diensten" data-en="Services">Diensten</span></p>
+        <ul class="sf-ul">
+          <li><a href="educatie.html"><span data-nl="Educatie" data-en="Education">Educatie</span></a></li>
+          <li><a href="consultancy.html"><span data-nl="Advies" data-en="Advisory">Advies</span></a></li>
+          <li><a href="implementatie.html"><span data-nl="Implementatie" data-en="Implementation">Implementatie</span></a></li>
+          <li><a href="beheer.html"><span data-nl="Beheer" data-en="Management">Beheer</span></a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="sf-h"><span data-nl="Bedrijf" data-en="Company">Bedrijf</span></p>
+        <ul class="sf-ul">
+          <li><a href="over-ons.html"><span data-nl="Over ons" data-en="About">Over ons</span></a></li>
+          <li><a href="index.html#referenties"><span data-nl="Referenties" data-en="References">Referenties</span></a></li>
+          <li><a href="kennisbank/"><span data-nl="Artikelen" data-en="Articles">Artikelen</span></a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="sf-h">Contact</p>
+        <ul class="sf-ul">
+          <li><a href="mailto:info@sila-ai.nl">info@sila-ai.nl</a></li>
+          <li><a href="https://www.linkedin.com/company/sila-ai-nl" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://www.instagram.com/silaai.nl/" target="_blank" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="sf-bottom"><p class="sf-copy">© 2026 Sila. <span data-nl="Alle rechten voorbehouden." data-en="All rights reserved.">Alle rechten voorbehouden.</span></p></div>
+  </div>
+</footer>
+<script>
+(function(){
+  function sf(){
+    var en=document.documentElement.lang==='en';
+    document.querySelectorAll('.sf [data-nl]').forEach(function(el){el.textContent=el.getAttribute(en?'data-en':'data-nl');});
+  }
+  sf();
+  new MutationObserver(sf).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+})();
+</script>
+<!--/SF-->
+<script src="assets/sv-hero.js" defer></script>
 </body>
 </html>

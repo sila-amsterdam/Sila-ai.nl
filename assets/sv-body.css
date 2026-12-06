@@ -1,0 +1,30 @@
+/* Sila onderdelen onder de hero (Over ons en Beheer): rustig, handgetekend, pastelvlakken
+   in plaats van witte kaarten met pilletjes, bolletjes en iconen. Beweging blijft zoals de pagina het had. */
+.section-label,.chip{display:inline-block !important;background:none !important;border:0 !important;padding:0 !important;box-shadow:none !important;
+  font-family:'Caveat','Fraunces',cursive !important;font-size:1.7rem !important;font-weight:600 !important;line-height:1.1 !important;
+  color:#DC5A14 !important;text-transform:none !important;letter-spacing:0 !important;margin-bottom:.4rem !important}
+.section-label-dot{display:none !important}
+.hero-glow,.stats-glow,.cta-glow{display:none !important}
+
+/* vlakken */
+.session-card,.exp-card{background:#F5E6DD !important;border:0 !important;border-radius:26px !important;box-shadow:none !important}
+.session-card.featured,.exp-card:nth-child(2){background:#ECE5F2 !important}
+.exp-card:nth-child(3){background:#FCEFD9 !important}
+.session-card::before,.session-card::after,.exp-card::before,.exp-card::after{display:none !important}
+.session-badge{background:none !important;border:0 !important;padding:0 !important;font-family:'Caveat','Fraunces',cursive !important;font-size:1.5rem !important;font-weight:600 !important;color:#DC5A14 !important;text-transform:none !important;letter-spacing:0 !important}
+.exp-icon{display:none !important}
+.cert-link{color:#DC5A14 !important}
+
+/* stappen: grote handgeschreven cijfers in plaats van cirkels */
+.process-number{background:none !important;border:0 !important;box-shadow:none !important;width:auto !important;height:auto !important;
+  font-family:'Caveat','Fraunces',cursive !important;font-size:2.8rem !important;font-weight:600 !important;color:#DC5A14 !important;line-height:1 !important}
+.process-step{background:none !important;border:0 !important;box-shadow:none !important}
+
+/* veelgestelde vragen: lijnen in plaats van kaartjes */
+.faq-item{background:none !important;border:0 !important;border-bottom:1px solid hsl(20,18%,84%) !important;border-radius:0 !important;box-shadow:none !important}
+.faq-chevron{background:none !important;border:0 !important}
+
+/* afsluiter: licht, twee duidelijke knoppen zonder iconen */
+.cta-section{background:#F9F7F4 !important}
+.cta-opt-icon{display:none !important}
+.cta-opt{border-radius:22px !important}

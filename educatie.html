@@ -142,7 +142,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Karla:wght@300;400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Karla:wght@300;400;500;600;700&family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..900,0..100,0..1;1,9..144,300..900,0..100,0..1&family=Caveat:wght@500..700&display=swap" rel="stylesheet" />
 
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
@@ -151,7 +151,7 @@
         extend: {
           fontFamily: {
             sans:    ['Karla', 'system-ui', 'sans-serif'],
-            display: ['Lora', 'Georgia', 'serif'],
+            display: ['Fraunces', 'Georgia', 'serif'],
           },
         },
       },
@@ -215,7 +215,7 @@
     @media (max-width: 540px) { .top-bar { padding: 0.65rem 1.125rem; } }
 
     .top-bar-logo-text {
-      font-family: 'Lora', Georgia, serif;
+      font-family: 'Fraunces', Georgia, serif;
       font-size: 1.375rem;
       font-weight: 600;
       color: var(--fg);
@@ -577,7 +577,7 @@
     }
 
     .hero-title {
-      font-family: 'Lora', Georgia, serif;
+      font-family: 'Fraunces', Georgia, serif;
       font-size: clamp(2.5rem, 6.5vw, 4.5rem);
       font-weight: 600;
       line-height: 1.08;
@@ -680,7 +680,7 @@
 
     .section-header { text-align: center; margin-bottom: 3.5rem; }
     .section-title {
-      font-family: 'Lora', Georgia, serif;
+      font-family: 'Fraunces', Georgia, serif;
       font-size: clamp(1.875rem, 4vw, 2.75rem);
       font-weight: 600;
       letter-spacing: -0.022em;
@@ -728,7 +728,7 @@
       color: var(--primary);
     }
     .audience-title {
-      font-family: 'Lora', Georgia, serif;
+      font-family: 'Fraunces', Georgia, serif;
       font-weight: 600;
       font-size: 0.9375rem;
       color: hsl(20, 12%, 10%);
@@ -744,10 +744,11 @@
     /* ── Course Cards Grid ──────────────────────────── */
     .courses-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      grid-template-columns: 1fr;
       gap: 1.375rem;
       align-items: stretch;
     }
+    @media (min-width: 720px) { .courses-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 
     .course-card {
       background: #fff;
@@ -809,7 +810,7 @@
     .course-badge svg { flex-shrink: 0; }
 
     .course-title {
-      font-family: 'Lora', Georgia, serif;
+      font-family: 'Fraunces', Georgia, serif;
       font-size: 1.3125rem;
       font-weight: 600;
       color: hsl(20, 12%, 10%);
@@ -927,7 +928,7 @@
       margin-bottom: 2.5rem;
     }
     .category-label {
-      font-family: 'Lora', Georgia, serif;
+      font-family: 'Fraunces', Georgia, serif;
       font-size: clamp(1.5rem, 3vw, 2rem);
       font-weight: 600;
       letter-spacing: -0.02em;
@@ -996,7 +997,7 @@
       margin: 0 auto;
     }
     .cta-title {
-      font-family: 'Lora', Georgia, serif;
+      font-family: 'Fraunces', Georgia, serif;
       font-size: clamp(1.625rem, 3.5vw, 2.375rem);
       font-weight: 600;
       letter-spacing: -0.02em;
@@ -1029,7 +1030,7 @@
     @media (min-width: 768px)  { .footer-grid { grid-template-columns: 2fr 1fr 1fr 1fr; } }
 
     .footer-logo-text {
-      font-family: 'Lora', Georgia, serif;
+      font-family: 'Fraunces', Georgia, serif;
       font-size: 1.25rem;
       font-weight: 600;
       color: hsl(20,14%,80%);
@@ -1104,7 +1105,7 @@
     .faq-section { padding: 4.5rem 0 5.5rem; }
     .faq-wrap { max-width: 760px; margin: 0 auto; padding: 0 1.5rem; }
     .faq-header { text-align: center; }
-    .faq-title { font-family: 'Lora', Georgia, serif; font-size: clamp(1.65rem, 4vw, 2.35rem); font-weight: 600; letter-spacing: -0.022em; margin: 0.875rem 0 0.75rem; }
+    .faq-title { font-family: 'Fraunces', Georgia, serif; font-size: clamp(1.65rem, 4vw, 2.35rem); font-weight: 600; letter-spacing: -0.022em; margin: 0.875rem 0 0.75rem; }
     .faq-subtitle { color: var(--muted); font-size: 1rem; line-height: 1.7; margin: 0 auto; max-width: 560px; }
     .faq-list { margin-top: 2.25rem; display: flex; flex-direction: column; gap: 0.875rem; }
     .faq-item { background: var(--card); border: 1px solid var(--border); border-radius: 14px; }
@@ -1119,6 +1120,30 @@
     .faq-answer { padding: 0 1.375rem 1.25rem; }
     .faq-answer p { margin: 0; color: var(--muted); font-size: 0.9375rem; line-height: 1.7; }
   </style>
+<style id="sila-type">
+  /* Lettertype: Fraunces (zacht en eigenwijs) voor koppen, Caveat voor één handgeschreven woord, Karla voor tekst */
+  html{font-variation-settings:'SOFT' 100,'WONK' 1}
+  h1 em:not(#typing-target),h2 em,.section-title em,.cta-title em,.page-hero em{font-family:'Caveat','Fraunces',cursive;font-style:normal;font-weight:700;font-size:1.2em;letter-spacing:0;line-height:.9}
+</style>
+<style id="sf-css">
+.sf{background:hsl(20,8%,10%);color:hsl(20,10%,50%);padding:3.75rem 0 6rem;font-family:'Karla',system-ui,sans-serif;line-height:1.6}
+.sf *{box-sizing:border-box}
+.sf-wrap{max-width:1120px;margin:0 auto;padding:0 1.5rem}
+.sf-grid{display:grid;grid-template-columns:1fr;gap:2.25rem;padding-bottom:2.25rem;border-bottom:1px solid hsl(20,8%,18%)}
+@media(min-width:600px){.sf-grid{grid-template-columns:2fr 1fr 1fr}}
+@media(min-width:768px){.sf-grid{grid-template-columns:2fr 1fr 1fr 1fr}}
+.sf-logo{font-family:'Fraunces',Georgia,serif;font-size:1.25rem;font-weight:600;color:hsl(20,14%,80%);letter-spacing:-.02em;margin:0 0 .875rem}
+.sf-tag{font-size:.855rem;line-height:1.65;max-width:230px;color:hsl(20,12%,48%);margin:0}
+.sf-h{font-size:.78rem;font-weight:600;color:hsl(20,12%,72%);letter-spacing:.06em;text-transform:uppercase;margin:0 0 .875rem}
+.sf-ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.55rem}
+.sf-ul a{font-size:.855rem;color:hsl(20,12%,56%);text-decoration:none;transition:color .2s}
+.sf-ul a:hover{color:hsl(20,14%,86%)}
+.sf-ul a:focus-visible{outline:2px solid hsl(16,82%,54%);outline-offset:3px;border-radius:2px}
+.sf-ul a:active{color:#fff}
+.sf-bottom{padding-top:1.375rem}
+.sf-copy{font-size:.77rem;color:hsl(20,8%,40%);margin:0}
+</style>
+<link rel="stylesheet" href="assets/sv-hero.css">
 </head>
 <body>
 
@@ -1150,7 +1175,7 @@
   <a href="index.html#diensten"    class="nav-link mob-hide" data-i18n="nav.services">Diensten</a>
   <a href="over-ons.html"          class="nav-link mob-hide" data-i18n="nav.about">Over ons</a>
   <a href="index.html#referenties" class="nav-link mob-hide" data-i18n="nav.refs">Referenties</a>
-  <a href="kennisbank/" class="nav-link mob-hide" data-i18n="nav.kennisbank">Kennisbank</a>
+  <a href="kennisbank/" class="nav-link mob-hide" data-i18n="nav.kennisbank">Artikelen</a>
   <a href="index.html#nieuwsbrief" class="nav-link mob-hide" data-i18n="nav.newsletter">Nieuwsbrief</a>
   <button class="mob-menu-btn" id="mob-menu-btn" aria-label="Menu openen" aria-expanded="false">
     <svg width="18" height="14" viewBox="0 0 18 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
@@ -1164,7 +1189,7 @@
   <a href="index.html#diensten" data-i18n="nav.services">Diensten</a>
   <a href="over-ons.html" data-i18n="nav.about">Over ons</a>
   <a href="index.html#referenties" data-i18n="nav.refs">Referenties</a>
-  <a href="kennisbank/" data-i18n="nav.kennisbank">Kennisbank</a>
+  <a href="kennisbank/" data-i18n="nav.kennisbank">Artikelen</a>
   <a href="index.html#nieuwsbrief" data-i18n="nav.newsletter">Nieuwsbrief</a>
 </nav>
 
@@ -1172,32 +1197,78 @@
 <!-- ═══════════════════════════════════════════════════════
      HERO
 ════════════════════════════════════════════════════════ -->
-<section class="page-hero" aria-label="Educatie – hero">
-  <div class="hero-orb hero-orb-1" aria-hidden="true"></div>
-  <div class="hero-orb hero-orb-2" aria-hidden="true"></div>
-
-  <div class="wrap">
-    <div class="hero-label">
-      <span class="hero-label-line"></span>
-      <span data-i18n="hero.label">Educatie</span>
+<!--SV-HERO-->
+  <section class="sv-hero" aria-label="Educatie, hero">
+    <div class="sv-wrap">
+      <div class="sv-copy">
+        <nav class="service-switch" aria-label="Andere diensten van Sila">
+          <a href="consultancy.html"><span data-i18n="switch.cons">Advies</span> <svg width="11" height="11" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a><a href="implementatie.html"><span data-i18n="switch.impl">Implementatie</span> <svg width="11" height="11" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a><a href="beheer.html"><span data-nl="Beheer" data-en="Management">Beheer</span> <svg width="11" height="11" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+        </nav>
+        <h1 class="sv-title">
+          <span class="sr-only" data-i18n="hero.sr_title">AI Cursussen en Workshops Nederland: Leer AI begrijpen voor MKB</span>
+          <span aria-hidden="true"><span data-i18n="hero.title_line1">Leer AI begrijpen</span><br>en <em data-i18n="hero.title_em">toepassen</em></span>
+        </h1>
+        <p class="sv-lead" data-i18n="hero.lead">Onze workshops maken AI toegankelijk voor iedereen. Van basiskennis tot geavanceerde toepassingen, wij helpen jou en je team om AI effectief in te zetten.</p>
+      </div>
+      <figure class="sv-art"><svg viewBox="0 0 560 470" aria-hidden="true" focusable="false"><defs>
+  <filter id="svw" x="-20%" y="-20%" width="140%" height="140%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.016" numOctaves="2" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="3.4"/></filter>
+  <pattern id="svdots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#D9C9B8"/></pattern>
+  <pattern id="svgrid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#E6D8C8" stroke-width="1.2"/></pattern>
+</defs>
+  <g class="par" data-par="0.03">
+    <g filter="url(#svw)"><rect x="14" y="24" width="532" height="424" rx="32" fill="#EFE2D3" class="ink"/></g>
+  </g>
+  <g class="par" data-par="0.07">
+    <g transform="rotate(-4 150 240)"><g class="pop" style="--d:.2s;--dy:30px;--dr:-3deg">
+      <g filter="url(#svw)"><rect x="44" y="84" width="226" height="308" rx="9" fill="#FFFDF9" class="ink"/><path d="M62 146H254" stroke="#E4D6C8" stroke-width="1.6"/><path d="M62 176H254" stroke="#E4D6C8" stroke-width="1.6"/><path d="M62 206H254" stroke="#E4D6C8" stroke-width="1.6"/><path d="M62 236H254" stroke="#E4D6C8" stroke-width="1.6"/><path d="M62 266H254" stroke="#E4D6C8" stroke-width="1.6"/><path d="M62 296H254" stroke="#E4D6C8" stroke-width="1.6"/><path d="M62 326H254" stroke="#E4D6C8" stroke-width="1.6"/><path d="M62 356H254" stroke="#E4D6C8" stroke-width="1.6"/></g>
+      <circle cx="47" cy="112" r="4.5" fill="#3A2A20"/><circle cx="47" cy="146" r="4.5" fill="#3A2A20"/><circle cx="47" cy="180" r="4.5" fill="#3A2A20"/><circle cx="47" cy="214" r="4.5" fill="#3A2A20"/><circle cx="47" cy="248" r="4.5" fill="#3A2A20"/><circle cx="47" cy="282" r="4.5" fill="#3A2A20"/><circle cx="47" cy="316" r="4.5" fill="#3A2A20"/><circle cx="47" cy="350" r="4.5" fill="#3A2A20"/>
+      <text x="66" y="128" font-size="27" font-weight="700" data-nl="Wat is een prompt?" data-en="What is a prompt?">Wat is een prompt?</text>
+      <path d="M66 138 C 110 144, 170 134, 240 140" class="ink or" stroke-width="3" opacity=".9"/>
+      <g class="pop" style="--d:.8s;--dx:-14px;--dy:0px"><text x="66" y="178" font-size="25" data-nl="1. Vraag stellen" data-en="1. Ask">1. Vraag stellen</text></g>
+      <g class="pop" style="--d:1.1s;--dx:-14px;--dy:0px"><text x="66" y="208" font-size="25" data-nl="2. Context geven" data-en="2. Add context">2. Context geven</text></g>
+      <g class="pop" style="--d:1.4s;--dx:-14px;--dy:0px"><text x="66" y="238" font-size="25" data-nl="3. Verfijnen" data-en="3. Refine">3. Verfijnen</text></g>
+      <g class="pop" style="--d:1.9s;--dy:6px">
+        <rect x="66" y="278" width="22" height="22" rx="4" class="ink"/><path d="M71 289 L77 295 L87 280" class="ink or" stroke-width="3.4"/>
+        <text x="98" y="297" font-size="26" style="fill:#DC5A14" font-weight="700" data-nl="Zelf gedaan!" data-en="Did it myself!">Zelf gedaan!</text>
+      </g>
+    </g></g>
+  </g>
+  <g class="par" data-par="0.05">
+    <g transform="translate(298 66)"><g class="pop" style="--d:.45s;--dy:-24px">
+      <g filter="url(#svw)">
+        <rect x="0" y="0" width="212" height="138" rx="11" fill="#fff" class="ink"/>
+        <path d="M-16 150H228L216 174H-4Z" fill="#FAF6F1" class="ink"/>
+        <rect x="86" y="158" width="40" height="9" rx="4" fill="none" class="ink" stroke-width="1.5"/>
+      </g>
+      <rect x="16" y="18" width="128" height="26" rx="13" fill="#F5E6DD"/>
+      <rect x="28" y="28" width="86" height="6" rx="3" fill="#3A2A20" opacity=".55"/>
+      <rect x="62" y="54" width="132" height="26" rx="13" fill="#EAE0F4"/>
+      <rect x="76" y="64" width="90" height="6" rx="3" fill="#3A2A20" opacity=".55"/>
+      <circle cx="32" cy="106" r="5" fill="#DC5A14" class="pulse" style="--d:0s"/><circle cx="48" cy="106" r="5" fill="#DC5A14" class="pulse" style="--d:.35s"/><circle cx="64" cy="106" r="5" fill="#DC5A14" class="pulse" style="--d:.7s"/>
+    </g></g>
+  </g>
+  <g class="par" data-par="0.10">
+    <g transform="translate(330 256) rotate(6)"><g class="pop" style="--d:1.0s;--dy:-34px;--dr:10deg"><g class="bob" style="--d:.2s">
+      <rect width="84" height="84" rx="3" fill="#FBD9C4" class="ink" stroke-width="1.6"/><text x="14" y="52" font-size="30" data-nl="tip" data-en="tip">tip</text></g></g></g>
+    <g transform="translate(414 240) rotate(-5)"><g class="pop" style="--d:1.2s;--dy:-34px;--dr:-10deg"><g class="bob" style="--d:1.1s">
+      <rect width="84" height="84" rx="3" fill="#FCE9B8" class="ink" stroke-width="1.6"/><text x="12" y="52" font-size="30" data-nl="vraag?" data-en="ask?">vraag?</text></g></g></g>
+    <g transform="translate(372 330) rotate(3)"><g class="pop" style="--d:1.4s;--dy:-34px;--dr:8deg"><g class="bob" style="--d:2s">
+      <rect width="84" height="84" rx="3" fill="#E8DEF3" class="ink" stroke-width="1.6"/><text x="14" y="52" font-size="30" data-nl="doen!" data-en="do it!">doen!</text></g></g></g>
+  </g>
+  <g class="par" data-par="0.04">
+    <g class="pop" style="--d:.9s;--dy:20px">
+      <g filter="url(#svw)"><circle cx="482" cy="388" r="31" fill="#fff" class="ink"/><circle cx="482" cy="388" r="22" fill="#8A5636"/>
+      <path d="M512 376 C 532 372, 532 402, 510 400" class="ink"/></g>
+      <path d="M470 346 C 462 336, 478 332, 470 322" class="ink" opacity=".5"/><path d="M488 348 C 480 338, 496 334, 488 324" class="ink" opacity=".5"/>
+    </g>
+    <g transform="translate(246 424) rotate(-12)"><g class="pop" style="--d:1.6s;--dx:20px;--dy:0px">
+      <rect width="112" height="13" rx="2" fill="#F2B84B" class="ink" stroke-width="1.6"/><path d="M112 0 L134 6.5 L112 13Z" fill="#F5E6DD" class="ink" stroke-width="1.6"/>
+    </g></g>
+  </g>
+</svg></figure>
     </div>
-
-    <div class="service-switch" aria-label="Andere diensten van Sila">
-      <a href="consultancy.html"><span data-i18n="switch.cons">Consultancy</span> <svg width="11" height="11" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
-      <a href="implementatie.html"><span data-i18n="switch.impl">Implementatie</span> <svg width="11" height="11" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
-    </div>
-
-    <h1 class="hero-title">
-      <span class="sr-only" data-i18n="hero.sr_title">AI Cursussen en Workshops Nederland: Leer AI begrijpen voor MKB</span>
-      <span aria-hidden="true"><span data-i18n="hero.title_line1">Leer AI begrijpen</span><br>en <em data-i18n="hero.title_em">toepassen</em></span>
-    </h1>
-
-    <p class="hero-lead" data-i18n="hero.lead">
-      Onze workshops maken AI toegankelijk voor iedereen. Van basiskennis tot geavanceerde toepassingen, wij helpen jou en je team om AI effectief in te zetten.
-    </p>
-
-  </div>
-</section>
+  </section>
+<!--/SV-HERO-->
 
 
 <!-- ═══════════════════════════════════════════════════════
@@ -1247,12 +1318,6 @@
         </span>
       </div>
 
-      <div class="tier-filter" id="filter-workshop">
-        <button class="tier-filter-btn active" data-filter="all" onclick="filterTier('workshop',this,'all')" data-i18n="filter.all">Alle</button>
-        <button class="tier-filter-btn" data-filter="start" onclick="filterTier('workshop',this,'start')" data-i18n="filter.start">Start</button>
-        <button class="tier-filter-btn" data-filter="groei" onclick="filterTier('workshop',this,'groei')" data-i18n="filter.groei">Groei</button>
-        <button class="tier-filter-btn" data-filter="expert" onclick="filterTier('workshop',this,'expert')" data-i18n="filter.expert">Expert</button>
-      </div>
 
       <div class="courses-grid" id="grid-workshop">
 
@@ -1313,64 +1378,6 @@
           </div>
         </article>
 
-        <!-- Workshop Expert: AI Workshop op Locatie -->
-        <article class="course-card reveal" style="transition-delay:.2s;" data-tier="expert">
-          <div class="card-header">
-            <span class="tier-badge tier-expert" data-i18n="tier.expert">Expert</span>
-            <div class="course-badge">
-              <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
-                <circle cx="12" cy="10" r="3"/>
-              </svg>
-              <span data-i18n="ws3.meta">1 dag &nbsp;•&nbsp; Op locatie</span>
-            </div>
-            <h3 class="course-title" data-i18n="ws3.title">AI Workshop op Locatie</h3>
-            <p class="course-body" data-i18n="ws3.body">Een intensieve dag waarin we met jouw team aan de slag gaan met AI-tools relevant voor jullie sector.</p>
-          </div>
-          <div class="card-body">
-            <ul class="feature-list" aria-label="Wat je krijgt">
-              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><polyline points="2,6 5,9 10,3"/></svg></span><span data-i18n="ws3.f1">Maatwerk programma</span></li>
-              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><polyline points="2,6 5,9 10,3"/></svg></span><span data-i18n="ws3.f2">Hands-on oefeningen</span></li>
-              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><polyline points="2,6 5,9 10,3"/></svg></span><span data-i18n="ws3.f3">Actieplan</span></li>
-            </ul>
-          </div>
-          <div class="card-footer" style="justify-content:flex-end;">
-            <a href="contact.html?bericht=Hi+Sila%2C+ik+zou+graag+meer+informatie+willen+over+de+AI+Workshop+op+Locatie." class="card-cta">
-              <span data-i18n="card.plan">Iets inplannen</span>
-              <svg width="11" height="11" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
-            </a>
-          </div>
-        </article>
-
-        <!-- Workshop Groei: Claude Code Workshop -->
-        <article class="course-card reveal" style="transition-delay:.0s;" data-tier="groei">
-          <div class="card-header">
-            <span class="tier-badge tier-groei" data-i18n="tier.groei">Groei</span>
-            <div class="course-badge">
-              <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <circle cx="12" cy="12" r="10"/>
-                <polyline points="12 6 12 12 16 14"/>
-              </svg>
-              <span data-i18n="ws4.meta">1 dag &nbsp;&#8226;&nbsp; Op locatie of online</span>
-            </div>
-            <h3 class="course-title" data-i18n="ws4.title">Claude Code Workshop</h3>
-            <p class="course-body" data-i18n="ws4.body">Ga praktisch aan de slag met Claude Code als werkpartner. Je leert taken uitbesteden en herhalend werk automatiseren, zoals Sila het zelf dagelijks doet.</p>
-          </div>
-          <div class="card-body">
-            <ul class="feature-list" aria-label="Wat je krijgt">
-              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><polyline points="2,6 5,9 10,3"/></svg></span><span data-i18n="ws4.f1">Hands-on met je eigen taken</span></li>
-              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><polyline points="2,6 5,9 10,3"/></svg></span><span data-i18n="ws4.f2">Werken met bestanden, code en documenten</span></li>
-              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><polyline points="2,6 5,9 10,3"/></svg></span><span data-i18n="ws4.f3">Vanuit de praktijk van Sila zelf</span></li>
-            </ul>
-          </div>
-          <div class="card-footer" style="justify-content:flex-end;">
-            <a href="contact.html?bericht=Hi+Sila%2C+ik+zou+graag+meer+informatie+willen+over+de+Claude+Code+Workshop." class="card-cta">
-              <span data-i18n="card.plan">Iets inplannen</span>
-              <svg width="11" height="11" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
-            </a>
-          </div>
-        </article>
-
         <!-- Workshop Groei: Automatisering Workshop -->
         <article class="course-card reveal" style="transition-delay:.1s;" data-tier="groei">
           <div class="card-header">
@@ -1394,64 +1401,6 @@
           </div>
           <div class="card-footer" style="justify-content:flex-end;">
             <a href="contact.html?bericht=Hi+Sila%2C+ik+zou+graag+meer+informatie+willen+over+de+Automatisering+Workshop." class="card-cta">
-              <span data-i18n="card.plan">Iets inplannen</span>
-              <svg width="11" height="11" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
-            </a>
-          </div>
-        </article>
-
-        <!-- Workshop Expert: AI-strategie voor Leiders -->
-        <article class="course-card reveal" style="transition-delay:.2s;" data-tier="expert">
-          <div class="card-header">
-            <span class="tier-badge tier-expert" data-i18n="tier.expert">Expert</span>
-            <div class="course-badge">
-              <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
-                <circle cx="12" cy="10" r="3"/>
-              </svg>
-              <span data-i18n="ws6.meta">1 dag &nbsp;&#8226;&nbsp; Op locatie</span>
-            </div>
-            <h3 class="course-title" data-i18n="ws6.title">AI-strategie voor Leiders</h3>
-            <p class="course-body" data-i18n="ws6.body">Voor leidinggevenden die willen weten waar AI wel en niet moet worden ingezet. Je leert AI aansturen als een teamlid: strategisch, helder en met een concreet plan.</p>
-          </div>
-          <div class="card-body">
-            <ul class="feature-list" aria-label="Wat je krijgt">
-              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><polyline points="2,6 5,9 10,3"/></svg></span><span data-i18n="ws6.f1">Denkkader om AI-keuzes te maken</span></li>
-              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><polyline points="2,6 5,9 10,3"/></svg></span><span data-i18n="ws6.f2">Een concreet actieplan voor je team</span></li>
-              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><polyline points="2,6 5,9 10,3"/></svg></span><span data-i18n="ws6.f3">Geschikt voor directie en management</span></li>
-            </ul>
-          </div>
-          <div class="card-footer" style="justify-content:flex-end;">
-            <a href="contact.html?bericht=Hi+Sila%2C+ik+zou+graag+meer+informatie+willen+over+de+AI-strategie+voor+Leiders+workshop." class="card-cta">
-              <span data-i18n="card.plan">Iets inplannen</span>
-              <svg width="11" height="11" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
-            </a>
-          </div>
-        </article>
-
-        <!-- Workshop Start: AI voor Zelfstandigen -->
-        <article class="course-card reveal" style="transition-delay:.1s;" data-tier="start">
-          <div class="card-header">
-            <span class="tier-badge tier-start" data-i18n="tier.start">Start</span>
-            <div class="course-badge">
-              <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <circle cx="12" cy="12" r="10"/>
-                <polyline points="12 6 12 12 16 14"/>
-              </svg>
-              <span data-i18n="ws7.meta">Halve dag &nbsp;&#8226;&nbsp; Op locatie of online</span>
-            </div>
-            <h3 class="course-title" data-i18n="ws7.title">AI voor Zelfstandigen</h3>
-            <p class="course-body" data-i18n="ws7.body">Speciaal voor zzp'ers en kleine teams. Je leert AI inzetten voor je eigen bedrijf, van administratie tot klantcontact, zonder technische achtergrond.</p>
-          </div>
-          <div class="card-body">
-            <ul class="feature-list" aria-label="Wat je krijgt">
-              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><polyline points="2,6 5,9 10,3"/></svg></span><span data-i18n="ws7.f1">Direct toepasbaar op je eigen werk</span></li>
-              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><polyline points="2,6 5,9 10,3"/></svg></span><span data-i18n="ws7.f2">Klein groepsformaat of individueel</span></li>
-              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><polyline points="2,6 5,9 10,3"/></svg></span><span data-i18n="ws7.f3">Geen technische voorkennis nodig</span></li>
-            </ul>
-          </div>
-          <div class="card-footer" style="justify-content:flex-end;">
-            <a href="contact.html?bericht=Hi+Sila%2C+ik+zou+graag+meer+informatie+willen+over+de+AI+voor+Zelfstandigen+workshop." class="card-cta">
               <span data-i18n="card.plan">Iets inplannen</span>
               <svg width="11" height="11" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
             </a>
@@ -1580,48 +1529,55 @@
 <!-- ═══════════════════════════════════════════════════════
      FOOTER
 ════════════════════════════════════════════════════════ -->
-<footer id="contact-footer" aria-label="Paginavoettekst">
-  <div class="wrap">
-    <div class="footer-grid">
-
+<!--SF-->
+<footer class="sf" id="contact-footer" aria-label="Paginavoettekst">
+  <div class="sf-wrap">
+    <div class="sf-grid">
       <div>
-        <p class="footer-logo-text">sila</p>
-        <p class="footer-tagline" data-i18n="footer.tagline">Jouw AI transformatiepartner. Begeleiding en persoonlijke aandacht op maat.</p>
+        <p class="sf-logo">sila</p>
+        <p class="sf-tag"><span data-nl="Jouw AI transformatiepartner. Begeleiding en persoonlijke aandacht op maat." data-en="Your AI transformation partner. Personal guidance tailored to you.">Jouw AI transformatiepartner. Begeleiding en persoonlijke aandacht op maat.</span></p>
       </div>
-
       <div>
-        <p class="footer-heading" data-i18n="footer.services">Diensten</p>
-        <ul class="footer-links">
-          <li><a href="educatie.html" data-i18n="footer.education">Educatie</a></li>
-          <li><a href="index.html#diensten" data-i18n="footer.consultancy">Consultancy</a></li>
-          <li><a href="index.html#diensten" data-i18n="footer.implementation">Implementatie</a></li>
+        <p class="sf-h"><span data-nl="Diensten" data-en="Services">Diensten</span></p>
+        <ul class="sf-ul">
+          <li><a href="educatie.html"><span data-nl="Educatie" data-en="Education">Educatie</span></a></li>
+          <li><a href="consultancy.html"><span data-nl="Advies" data-en="Advisory">Advies</span></a></li>
+          <li><a href="implementatie.html"><span data-nl="Implementatie" data-en="Implementation">Implementatie</span></a></li>
+          <li><a href="beheer.html"><span data-nl="Beheer" data-en="Management">Beheer</span></a></li>
         </ul>
       </div>
-
       <div>
-        <p class="footer-heading" data-i18n="footer.company">Bedrijf</p>
-        <ul class="footer-links">
-          <li><a href="over-ons.html" data-i18n="footer.about">Over ons</a></li>
-          <li><a href="index.html#referenties" data-i18n="footer.refs">Referenties</a></li>
+        <p class="sf-h"><span data-nl="Bedrijf" data-en="Company">Bedrijf</span></p>
+        <ul class="sf-ul">
+          <li><a href="over-ons.html"><span data-nl="Over ons" data-en="About">Over ons</span></a></li>
+          <li><a href="index.html#referenties"><span data-nl="Referenties" data-en="References">Referenties</span></a></li>
+          <li><a href="kennisbank/"><span data-nl="Artikelen" data-en="Articles">Artikelen</span></a></li>
+          <li><a href="contact.html">Contact</a></li>
         </ul>
       </div>
-
       <div>
-        <p class="footer-heading" data-i18n="footer.contact">Contact</p>
-        <ul class="footer-links">
+        <p class="sf-h">Contact</p>
+        <ul class="sf-ul">
           <li><a href="mailto:info@sila-ai.nl">info@sila-ai.nl</a></li>
           <li><a href="https://www.linkedin.com/company/sila-ai-nl" target="_blank" rel="noopener">LinkedIn</a></li>
           <li><a href="https://www.instagram.com/silaai.nl/" target="_blank" rel="noopener">Instagram</a></li>
         </ul>
       </div>
-
     </div>
-
-    <div class="footer-bottom">
-      <p class="footer-copy" data-i18n="footer.copy">© 2026 Sila. Alle rechten voorbehouden.</p>
-    </div>
+    <div class="sf-bottom"><p class="sf-copy">© 2026 Sila. <span data-nl="Alle rechten voorbehouden." data-en="All rights reserved.">Alle rechten voorbehouden.</span></p></div>
   </div>
 </footer>
+<script>
+(function(){
+  function sf(){
+    var en=document.documentElement.lang==='en';
+    document.querySelectorAll('.sf [data-nl]').forEach(function(el){el.textContent=el.getAttribute(en?'data-en':'data-nl');});
+  }
+  sf();
+  new MutationObserver(sf).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+})();
+</script>
+<!--/SF-->
 
 
 <!-- ═══════════════════════════════════════════════════════
@@ -1634,7 +1590,7 @@
 const T_EDU = {
   nl: {
     'back': 'Terug',
-    'nav.services': 'Diensten', 'nav.about': 'Over ons', 'nav.refs': 'Referenties', 'nav.kennisbank': 'Kennisbank', 'nav.newsletter': 'Nieuwsbrief', 'nav.contact': 'Contact',
+    'nav.services': 'Diensten', 'nav.about': 'Over ons', 'nav.refs': 'Referenties', 'nav.kennisbank': 'Artikelen', 'nav.newsletter': 'Nieuwsbrief', 'nav.contact': 'Contact',
     'contact.btn_info': 'Neem contact op',
     'faq.label': 'Vragen & antwoorden',
     'faq.title': 'Veelgestelde vragen over AI-workshops',
@@ -1652,7 +1608,7 @@ const T_EDU = {
     'hero.plan': 'Plan een gesprek',
     'hero.label': 'Educatie',
     'switch.edu': 'Educatie',
-    'switch.cons': 'Consultancy',
+    'switch.cons': 'Advies',
     'switch.impl': 'Implementatie',
     'hero.sr_title': 'AI Workshops Nederland: Leer AI toepassen voor MKB en zelfstandigen',
     'hero.title_line1': 'Leer AI begrijpen',
@@ -1733,7 +1689,7 @@ const T_EDU = {
     'footer.tagline': 'Jouw AI transformatiepartner. Begeleiding en persoonlijke aandacht op maat.',
     'footer.services': 'Diensten',
     'footer.education': 'Educatie',
-    'footer.consultancy': 'Consultancy',
+    'footer.consultancy': 'Advies',
     'footer.implementation': 'Implementatie',
     'footer.company': 'Bedrijf',
     'footer.about': 'Over ons',
@@ -1749,7 +1705,7 @@ const T_EDU = {
   },
   en: {
     'back': 'Back',
-    'nav.services': 'Services', 'nav.about': 'About', 'nav.refs': 'References', 'nav.kennisbank': 'Knowledge base', 'nav.newsletter': 'Newsletter', 'nav.contact': 'Contact',
+    'nav.services': 'Services', 'nav.about': 'About', 'nav.refs': 'References', 'nav.kennisbank': 'Articles', 'nav.newsletter': 'Newsletter', 'nav.contact': 'Contact',
     'contact.btn_info': 'Contact us',
     'faq.label': 'Questions & answers',
     'faq.title': 'Frequently asked questions about AI workshops',
@@ -1767,7 +1723,7 @@ const T_EDU = {
     'hero.plan': 'Plan a call',
     'hero.label': 'Education',
     'switch.edu': 'Education',
-    'switch.cons': 'Consultancy',
+    'switch.cons': 'Advisory',
     'switch.impl': 'Implementation',
     'hero.sr_title': 'AI Workshops in the Netherlands: Learn to apply AI for SMEs and freelancers',
     'hero.title_line1': 'Learn to understand AI',
@@ -1848,7 +1804,7 @@ const T_EDU = {
     'footer.tagline': 'Your AI transformation partner. Guidance and personal attention tailored to you.',
     'footer.services': 'Services',
     'footer.education': 'Education',
-    'footer.consultancy': 'Consultancy',
+    'footer.consultancy': 'Advisory',
     'footer.implementation': 'Implementation',
     'footer.company': 'Company',
     'footer.about': 'About us',
@@ -1973,5 +1929,6 @@ function filterTier(section, btn, tier) {
 </script>
 <script src="chatbot-widget.js"></script>
 
+<script src="assets/sv-hero.js" defer></script>
 </body>
 </html>
