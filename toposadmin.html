@@ -404,9 +404,14 @@
       <p class="intro" id="paneelintro">Geef het onderwerp en de bronnen. Het systeem schrijft het artikel en zet het als Google Doc klaar voor review.</p>
 
       <div class="tabs" role="tablist" aria-label="Onderdelen van Topos">
+        <button type="button" class="tab" role="tab" id="tab-vragenlijst" aria-controls="paneel-vragenlijst" aria-selected="false" tabindex="-1">Vragenlijst</button>
         <button type="button" class="tab" role="tab" id="tab-artikel" aria-controls="paneel-artikel" aria-selected="true">Nieuw artikel</button>
         <button type="button" class="tab" role="tab" id="tab-extra" aria-controls="paneel-extra" aria-selected="false" tabindex="-1">Extra run</button>
         <button type="button" class="tab" role="tab" id="tab-feedback" aria-controls="paneel-feedback" aria-selected="false" tabindex="-1">Feedback <span class="tel" id="fb-tel" hidden></span></button>
+      </div>
+
+      <div id="paneel-vragenlijst" role="tabpanel" aria-labelledby="tab-vragenlijst" hidden>
+        <div id="vragenlijstVorm"></div>
       </div>
 
       <div id="paneel-extra" role="tabpanel" aria-labelledby="tab-extra" hidden>
@@ -669,6 +674,7 @@
     </main>
   </div>
 
+<script src="/toposadmin-vragenlijst.js"></script>
 <script>
 (function () {
   'use strict';
@@ -1260,14 +1266,26 @@
 
   // ---------- Tabs ----------
   const TABS = {
+    vragenlijst: { titel: 'Vragenlijst nieuwe klant', intro: 'Vul samen met een nieuwe klant de vragenlijst in. De antwoorden komen in de sheet in tab Intake en Jamal krijgt een melding.' },
     artikel: { titel: 'Nieuw artikel', intro: 'Geef het onderwerp en de bronnen. Het systeem schrijft het artikel en zet het als Google Doc klaar voor review.' },
     extra: { titel: 'Extra run', intro: 'Is er buiten de woensdag om een artikel nodig? Elk artikel kun je één keer per week extra laten schrijven. Het onderwerp komt uit de planning.' },
     feedback: { titel: 'Feedback', intro: 'Geef feedback op een artikel of op de werkwijze. Alles komt op één plek, met de status erbij zodra het is opgepakt.' }
   };
-  const TAB_VOLGORDE = ['artikel', 'extra', 'feedback'];
+  const TAB_VOLGORDE = ['vragenlijst', 'artikel', 'extra', 'feedback'];
+  let vragenlijstGetoond = false;
   let fbRijen = [];
   let fbFilter = { status: 'open', prioriteit: '', klant: '', zoek: '' };
   let fbVerstuurt = false;
+
+  function toonVragenlijst() {
+    if (vragenlijstGetoond || !window.ToposVragenlijst) return;
+    vragenlijstGetoond = true;
+    window.ToposVragenlijst.toonFormulier(document, $('vragenlijstVorm'), async (intake) => {
+      const r = await api({ actie: 'intake_indienen', intake });
+      if (r.status === 200 && r.data.ok) return { ok: true, tekst: r.data.bestond ? 'Deze antwoorden stonden er al, nummer ' + r.data.id + '.' : 'Opgeslagen als ' + r.data.id + '. Jamal krijgt een melding.' };
+      return { ok: false, tekst: r.data.bericht || 'Opslaan lukte niet. Probeer het zo opnieuw.' };
+    });
+  }
 
   function kiesTab(naam, focus) {
     if (!TABS[naam]) naam = 'artikel';
@@ -1281,6 +1299,7 @@
     $('paneelintro').textContent = TABS[naam].intro;
     try { history.replaceState(null, '', location.pathname + (naam === 'artikel' ? '' : '#' + naam)); } catch (e) { /* adresbalk bijwerken is niet essentieel */ }
     if (focus) $('tab-' + naam).focus();
+    if (naam === 'vragenlijst') toonVragenlijst();
     if (naam === 'feedback') { renderFeedback(); ververFeedback(); }
     if (naam === 'extra') { extraVraag = null; ververExtra(); } else stopExtraTimer();
   }

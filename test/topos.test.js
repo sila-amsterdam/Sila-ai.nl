@@ -531,3 +531,31 @@ test('pagina: een regel van de extra run per stand', () => {
   assert.strictEqual(r({ status: 'vrij' }, false, true).uit, true);
   assert.strictEqual(r({ status: 'vrij', mislukt: true }).let, true);
 });
+
+// ---------- vragenlijst nieuwe klant (intake_indienen) ----------
+test('handler: intake_indienen zonder sessie wordt geweigerd', async () => {
+  const { handler, fetch } = maak();
+  const res = await roep(handler, { body: { actie: 'intake_indienen', intake: { klant: 'X' } } });
+  assert.strictEqual(res.statusCode, 401);
+  assert.strictEqual(fetch.calls.length, 0);
+});
+test('handler: intake_indienen stuurt alleen actie en intake door, zonder botveld', async () => {
+  const { handler, fetch } = maak({ json: { ok: true, id: 'IN-20261206-1' } });
+  const res = await roep(handler, { body: { actie: 'intake_indienen', intake: { klant: 'Voorbeeld' }, controle: 'x', extra: 1 }, cookie: geldigeCookie() });
+  assert.strictEqual(res.statusCode, 200);
+  assert.deepStrictEqual(fetch.calls[0].body, { actie: 'intake_indienen', intake: { klant: 'Voorbeeld' } });
+});
+test('handler: intake_indienen zonder object of te groot bereikt n8n niet', async () => {
+  const { handler, fetch } = maak();
+  for (const intake of [undefined, 'tekst', [1], { a: 'x'.repeat(70000) }]) {
+    const res = await roep(handler, { body: { actie: 'intake_indienen', intake }, cookie: geldigeCookie() });
+    assert.strictEqual(res.statusCode, 400);
+  }
+  assert.strictEqual(fetch.calls.length, 0);
+});
+test('handler: intake_indienen geeft een afwijzing van n8n door', async () => {
+  const { handler } = maak({ json: { ok: false, fout: 'ongeldig', bericht: 'Nog niet compleet: klant.' } });
+  const res = await roep(handler, { body: { actie: 'intake_indienen', intake: {} }, cookie: geldigeCookie() });
+  assert.strictEqual(res.statusCode, 400);
+  assert.strictEqual(res.json().bericht, 'Nog niet compleet: klant.');
+});

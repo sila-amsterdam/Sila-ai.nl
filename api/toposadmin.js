@@ -4,6 +4,7 @@
 const crypto = require('node:crypto');
 const { maakSessie, controleerSessie, GELDIG_MS } = require('./_topos/sessie.js');
 const { valideerAanvraag } = require('./_topos/valideer.js');
+const { valideerIntake } = require('./_topos/intake.js');
 const { valideerFeedback, valideerPrioriteit, valideerNotitie, valideerStatus, FEEDBACK_VELDEN, PRIORITEIT_VELDEN, NOTITIE_VELDEN, STATUS_VELDEN } = require('./_topos/feedback.js');
 
 const N8N_URL = 'https://n8n.sila-ai.nl/webhook/topos-api';
@@ -130,7 +131,7 @@ function maakHandler(deps = {}) {
       return stuur(200, { ok: true }, { 'Set-Cookie': `${COOKIE}=; HttpOnly; Secure; SameSite=Strict; Path=/; Max-Age=0` });
     }
 
-    if (!['clusters', 'lijst', 'nieuw', 'feedback_nieuw', 'feedback_lijst', 'feedback_artikelen', 'feedback_prioriteit', 'feedback_notitie', 'feedback_status', 'extra_status', 'extra_start'].includes(actie)) {
+    if (!['clusters', 'lijst', 'nieuw', 'feedback_nieuw', 'feedback_lijst', 'feedback_artikelen', 'feedback_prioriteit', 'feedback_notitie', 'feedback_status', 'extra_status', 'extra_start', 'intake_indienen'].includes(actie)) {
       return stuur(400, { ok: false, fout: 'ongeldig', bericht: 'Onbekende actie.' });
     }
 
@@ -142,6 +143,15 @@ function maakHandler(deps = {}) {
       if (actie === 'lijst') return stuur(200, await naarN8n({ actie: 'lijst' }));
 
       if (actie === 'feedback_lijst') return stuur(200, await naarN8n({ actie: 'feedback_lijst' }));
+
+      // Vragenlijst nieuwe klant: n8n controleert de inhoud en zet de antwoorden in tab Intake. Het verborgen botveld (controle) gaat nooit mee.
+      if (actie === 'intake_indienen') {
+        const iv = valideerIntake(body);
+        if (!iv.ok) return stuur(400, { ok: false, fout: 'ongeldig', bericht: iv.fout });
+        const intakeAntwoord = await naarN8n({ actie: 'intake_indienen', intake: body.intake }, N8N_TIMEOUT_SCHRIJVEN_MS);
+        if (intakeAntwoord && intakeAntwoord.ok === false) return stuur(FOUT_STATUS[intakeAntwoord.fout] || 400, intakeAntwoord);
+        return stuur(200, intakeAntwoord);
+      }
 
       if (actie === 'extra_status') return stuur(200, await naarN8n({ actie: 'extra_status' }));
 
