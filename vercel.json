@@ -1,11 +1,36 @@
 {
   "functions": {
-    "api/toposadmin.js": { "maxDuration": 60 }
+    "api/toposadmin.js": {
+      "maxDuration": 60
+    }
   },
   "rewrites": [
-    { "source": "/toposadmin", "destination": "/toposadmin.html" }
+    {
+      "source": "/toposadmin",
+      "destination": "/toposadmin.html"
+    }
   ],
   "headers": [
-    { "source": "/toposadmin", "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow" }] }
+    {
+      "source": "/toposadmin",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/kennisbank/ai-bureau-amsterdam.html",
+      "destination": "/kennisbank/ai-bureau-kiezen.html",
+      "permanent": true
+    },
+    {
+      "source": "/kennisbank/ai-bureau-amsterdam",
+      "destination": "/kennisbank/ai-bureau-kiezen.html",
+      "permanent": true
+    }
   ]
 }
