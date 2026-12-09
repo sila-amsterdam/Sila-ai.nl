@@ -98,4 +98,12 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://www.sila-ai.nl/kennisbank/ai-bureau-kiezen.html"/>
   </url>
 
+  <url>
+    <loc>https://www.sila-ai.nl/kennisbank/ai-strategie-consultant.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.sila-ai.nl/kennisbank/ai-strategie-consultant.html"/>
+  </url>
+
 </urlset>
