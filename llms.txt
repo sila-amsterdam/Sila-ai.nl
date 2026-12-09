@@ -1,6 +1,6 @@
 # Sila
 
-> Sila is een Nederlands AI-transformatiebedrijf dat MKB-bedrijven en leiders helpt AI op een menselijke, strategische en duurzame manier te omarmen.
+> Sila is een Nederlands AI-transformatiebedrijf dat ondernemers en teams in het mkb helpt AI op een menselijke, strategische en duurzame manier te omarmen.
 
 Sila (صلة) betekent in het Arabisch *verbinding* — en dat is precies wat we doen: bruggen bouwen tussen mens en technologie.
 
@@ -12,7 +12,7 @@ Sila (صلة) betekent in het Arabisch *verbinding* — en dat is precies wat we
 - **Oprichter:** Jamal Allam — AI specialist en consultant
 - **Vestiging:** Amsterdam, Nederland
 - **Website:** https://www.sila-ai.nl
-- **Doelgroep:** MKB-bedrijven, leiders en beslissers in Nederland die AI willen begrijpen en toepassen
+- **Doelgroep:** ondernemers en teams in het mkb in Nederland die AI willen begrijpen en toepassen
 - **Tagline:** Sila: Transformatiepartner in AI
 - **Taal:** Nederlands (primair), Engels op aanvraag
 
@@ -20,7 +20,7 @@ Sila (صلة) betekent in het Arabisch *verbinding* — en dat is precies wat we
 
 ### 1. Educatie
 Workshops die AI toegankelijk maken voor iedereen — van basiskennis tot concrete toepassingen. Geen jargon, gewoon heldere taal.
-- Workshops: live of online, gericht op teams en leiders, prijs op maat
+- Workshops: live of online, gericht op ondernemers en teams, prijs op maat
 - [Educatie pagina](https://www.sila-ai.nl/educatie.html)
 
 ### 2. Consultancy
@@ -43,13 +43,13 @@ Een build is nooit klaar op de dag van oplevering. Beheer is de vaste, maandelij
 ## Veelgestelde vragen (FAQ)
 
 **Wat is Sila?**
-Sila is een Nederlands AI-transformatiebedrijf opgericht in 2023 door Jamal Allam in Amsterdam. Sila helpt MKB-bedrijven en leiders in Nederland AI op een menselijke, strategische en duurzame manier te omarmen.
+Sila is een Nederlands AI-transformatiebedrijf opgericht in 2023 door Jamal Allam in Amsterdam. Sila helpt ondernemers en teams in het mkb in Nederland AI op een menselijke, strategische en duurzame manier te omarmen.
 
 **Wie is de oprichter van Sila?**
-Jamal Allam is de oprichter van Sila. Hij is AI-specialist en consultant, gevestigd in Amsterdam. Hij richtte Sila op in 2023 met de missie om AI toegankelijk te maken voor ondernemers en leiders in Nederland.
+Jamal Allam is de oprichter van Sila. Hij is AI-specialist en consultant, gevestigd in Amsterdam. Hij richtte Sila op in 2023 met de missie om AI toegankelijk te maken voor ondernemers en teams in Nederland.
 
 **Wat doet een AI-transformatiepartner?**
-Een AI-transformatiepartner zoals Sila begeleidt bedrijven van begin tot eind in hun AI-reis: kennisopbouw bij leiders en teams, uitstippelen van een AI-strategie en de concrete bouw van AI-tools, chatbots en automatiseringen.
+Een AI-transformatiepartner zoals Sila begeleidt bedrijven van begin tot eind in hun AI-reis: kennisopbouw bij ondernemers en teams, uitstippelen van een AI-strategie en de concrete bouw van AI-tools, chatbots en automatiseringen.
 
 **Is Sila een AI-bedrijf in Nederland?**
 Ja. Sila is gevestigd in Amsterdam en richt zich volledig op de Nederlandse markt. Alle diensten worden aangeboden in het Nederlands.
@@ -64,7 +64,7 @@ Workshops en consultancytrajecten zijn op maat geprijsd. Neem contact op via htt
 Sila is geen groot consultancybureau en geen generieke workshopaanbieder. Sila werkt persoonlijk, menselijk en op het tempo van de klant. De aanpak is strategisch en praktisch — niet technisch en jargon-gedreven.
 
 **Biedt Sila AI-workshops aan in Nederland?**
-Ja. Sila verzorgt AI-workshops voor teams en leiders, zowel op locatie in Amsterdam als online door heel Nederland.
+Ja. Sila verzorgt AI-workshops voor ondernemers en teams, zowel op locatie in Amsterdam als online door heel Nederland.
 
 **Kan Sila een chatbot bouwen voor mijn bedrijf?**
 Ja. Sila bouwt op maat gemaakte AI-chatbots voor MKB-bedrijven, voor zowel klantenservice als interne processen. Meer info op https://www.sila-ai.nl/implementatie.html
