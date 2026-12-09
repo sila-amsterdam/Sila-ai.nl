@@ -8,13 +8,13 @@
 
 ## Homepage — samenvatting
 
-Sila is een Nederlands AI-transformatiebedrijf dat ondernemers en teams in het mkb helpt AI op een menselijke, strategische en duurzame manier te omarmen. Sila (صلة) betekent in het Arabisch verbinding, en dat is precies wat het bedrijf doet: bruggen bouwen tussen mens en technologie.
+Sila is een Nederlands AI-transformatiebedrijf dat bedrijven, teams en individuele mensen helpt AI op een menselijke, strategische en duurzame manier te omarmen. Sila (صلة) betekent in het Arabisch verbinding, en dat is precies wat het bedrijf doet: bruggen bouwen tussen mens en technologie.
 
-Sila is opgericht in 2023 door Jamal Allam, AI-specialist en consultant, en is gevestigd in Amsterdam. De doelgroep is het Nederlandse mkb: ondernemers en teams die AI willen begrijpen en toepassen. De tagline is "Sila: Transformatiepartner in AI".
+Sila is opgericht in 2023 door Jamal Allam, AI-specialist en consultant, en is gevestigd in Amsterdam. De doelgroep is iedereen die AI wil begrijpen en toepassen: mkb-bedrijven, teams en individuele mensen. De tagline is "Sila: Transformatiepartner in AI".
 
 Sila werkt met drie pijlers die op elkaar aansluiten:
 
-1. Educatie — workshops die AI toegankelijk maken, van basiskennis tot concrete toepassingen, zonder jargon. Workshops zijn live of online, gericht op ondernemers en teams, en op maat geprijsd.
+1. Educatie — workshops die AI toegankelijk maken, van basiskennis tot concrete toepassingen, zonder jargon. Workshops zijn live of online, voor teams en individuele mensen, en op maat geprijsd.
 2. Consultancy — strategisch AI-advies op maat: van een eenmalige AI-audit tot een doorlopende maandelijkse sparringpartner, met als resultaat een concreet plan.
 3. Implementatie — het daadwerkelijk bouwen van AI-oplossingen: chatbots voor klantenservice en interne processen, workflow-automatisering met AI, en AI-integraties met bestaande systemen.
 
@@ -58,7 +58,7 @@ Een transformatiepartner doet het anders. Die begint bij de vraag wat AI eigenli
 
 Bij Sila is dat vertaald naar drie pijlers die op elkaar aansluiten:
 
-Educatie: eerst begrijpen wat AI is en wat het voor jouw team kan betekenen, via workshops, gericht op ondernemers en medewerkers zonder technische achtergrond.
+Educatie: eerst begrijpen wat AI is en wat het voor jouw team kan betekenen, via workshops, gericht op teams en individuele mensen zonder technische achtergrond.
 
 Consultancy: daarna bepalen wat je met die kennis gaat doen, samen een concreet, uitvoerbaar AI-plan maken: waar liggen de kansen, wat pak je eerst aan, wat past bij jouw bedrijf.
 
