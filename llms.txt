@@ -111,6 +111,7 @@ Heldere artikelen over AI voor het Nederlandse MKB, geschreven door Jamal Allam.
 - [AI-consultancy of een AI-workshop: wat past bij jouw bedrijf?](https://www.sila-ai.nl/kennisbank/ai-consultancy-of-cursus.html) — Legt het verschil uit tussen een AI-workshop (kennis opbouwen) en AI-consultancy (strategisch advies en een plan), met een eerlijk beslismodel en de bijbehorende prijzen.
 - [AI-bureau kiezen: waar let je op?](https://www.sila-ai.nl/kennisbank/ai-bureau-kiezen.html) — Vier vragen om een AI-bureau te stellen (bouwen ze zelf, kennen ze bedrijven zoals het jouwe, wat kost het, wat gebeurt er na oplevering), vijf waarschuwingstekens en hoe Sila het doet.
 - [AI-strategie consultant: wanneer helpt die jouw bedrijf?](https://www.sila-ai.nl/kennisbank/ai-strategie-consultant.html): Wanneer een AI-strategie consultant helpt, hoe je kiest wat eerst komt, welke afspraken je maakt over AI-gebruik en hoe Sila advies combineert met bouwen en beheer.
+- [Van pilot naar productie: zo voorkom je AI-stilstand](https://www.sila-ai.nl/kennisbank/pilot-naar-productie.html): Waarom AI-pilots vastlopen, welke fouten vaak voorkomen, hoe je een proces test met echt werk en wat er na de start nodig is om het draaiend te houden.
 
 Zie ook: [llms-full.txt](https://www.sila-ai.nl/llms-full.txt) voor de volledige tekst van alle kernpagina's.
 
@@ -129,3 +130,4 @@ Zie ook: [llms-full.txt](https://www.sila-ai.nl/llms-full.txt) voor de volledige
 - [AI-consultancy of een AI-workshop](https://www.sila-ai.nl/kennisbank/ai-consultancy-of-cursus.html)
 - [AI-bureau kiezen](https://www.sila-ai.nl/kennisbank/ai-bureau-kiezen.html)
 - [AI-strategie consultant](https://www.sila-ai.nl/kennisbank/ai-strategie-consultant.html)
+- [Van pilot naar productie](https://www.sila-ai.nl/kennisbank/pilot-naar-productie.html)

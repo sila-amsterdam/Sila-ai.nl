@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-NGBWZBXYP2"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-NGBWZBXYP2');
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Van pilot naar productie: zo voorkom je AI-stilstand | Sila</title>
+  <meta name="description" content="AI-pilot gestrand? Zo ga je van demo naar dagelijks werk: één proces, echte testgevallen, een eigenaar en controle na de start." />
+  <meta name="robots" content="index, follow" />
+  <meta name="author" content="Jamal Allam" />
+  <link rel="canonical" href="https://www.sila-ai.nl/kennisbank/pilot-naar-productie.html" />
+  <link rel="alternate" hreflang="nl" href="https://www.sila-ai.nl/kennisbank/pilot-naar-productie.html" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Van pilot naar productie: zo voorkom je AI-stilstand" />
+  <meta property="og:description" content="AI-pilot gestrand? Zo ga je van demo naar dagelijks werk: één proces, echte testgevallen, een eigenaar en controle na de start." />
+  <meta property="og:url" content="https://www.sila-ai.nl/kennisbank/pilot-naar-productie.html" />
+  <meta property="og:image" content="https://www.sila-ai.nl/assets/images/kennisbank/pilot-naar-productie.jpg" />
+  <meta property="og:locale" content="nl_NL" />
+  <meta property="og:site_name" content="Sila" />
+  <meta property="article:published_time" content="2026-12-09" />
+  <meta property="article:author" content="Jamal Allam" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Van pilot naar productie: zo voorkom je AI-stilstand" />
+  <meta name="twitter:description" content="AI-pilot gestrand? Zo ga je van demo naar dagelijks werk: één proces, echte testgevallen, een eigenaar en controle na de start." />
+  <meta name="twitter:image" content="https://www.sila-ai.nl/assets/images/kennisbank/pilot-naar-productie.jpg" />
+
+  <!-- Structured Data: Article + BreadcrumbList + FAQPage -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://www.sila-ai.nl/kennisbank/pilot-naar-productie.html#article",
+      "headline": "Van pilot naar productie: zo voorkom je AI-stilstand",
+      "description": "AI-pilot gestrand? Zo ga je van demo naar dagelijks werk: één proces, echte testgevallen, een eigenaar en controle na de start.",
+      "author": {
+        "@type": "Person",
+        "@id": "https://www.sila-ai.nl/#jamal-allam",
+        "name": "Jamal Allam",
+        "url": "https://www.sila-ai.nl/over-ons.html",
+        "jobTitle": "Oprichter en AI Specialist",
+        "sameAs": [
+          "https://www.linkedin.com/in/jamalallam/"
+        ]
+      },
+      "publisher": {
+        "@id": "https://www.sila-ai.nl/#organization"
+      },
+      "datePublished": "2026-12-09",
+      "dateModified": "2026-12-09",
+      "inLanguage": "nl-NL",
+      "image": "https://www.sila-ai.nl/assets/images/kennisbank/pilot-naar-productie.jpg",
+      "mainEntityOfPage": "https://www.sila-ai.nl/kennisbank/pilot-naar-productie.html"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.sila-ai.nl/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Kennisbank",
+          "item": "https://www.sila-ai.nl/kennisbank/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Van pilot naar productie",
+          "item": "https://www.sila-ai.nl/kennisbank/pilot-naar-productie.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Welk proces is geschikt om mee te beginnen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Kies werk dat vaak terugkomt en dat een duidelijke invoer en uitkomst heeft. Er mogen veel uitzonderingen zijn, als je ze vooraf kunt beschrijven."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Zelf bouwen of laten bouwen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Zelf bouwen kan prima als je team tijd heeft om te testen en te onderhouden. Heb je die niet, laat het dan bouwen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Hoe lang duurt het?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Dat hangt af van het aantal koppelingen en uitzonderingen. Reken tijd in voor testen met echt werk en voor aanpassen daarna."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Karla:wght@300;400;500;600;700&family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..900,0..100,0..1;1,9..144,300..900,0..100,0..1&family=Caveat:wght@500..700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="kennisbank.css" />
+<style id="sila-type">
+  /* Lettertype: Fraunces (zacht en eigenwijs) voor koppen, Caveat voor één handgeschreven woord, Karla voor tekst */
+  html{font-variation-settings:'SOFT' 100,'WONK' 1}
+  h1 em:not(#typing-target),h2 em,.section-title em,.cta-title em,.page-hero em{font-family:'Caveat','Fraunces',cursive;font-style:normal;font-weight:700;font-size:1.2em;letter-spacing:0;line-height:.9}
+</style>
+<style id="sf-css">
+.sf{background:hsl(20,8%,10%);color:hsl(20,10%,50%);padding:3.75rem 0 6rem;font-family:'Karla',system-ui,sans-serif;line-height:1.6}
+.sf *{box-sizing:border-box}
+.sf-wrap{max-width:1120px;margin:0 auto;padding:0 1.5rem}
+.sf-grid{display:grid;grid-template-columns:1fr;gap:2.25rem;padding-bottom:2.25rem;border-bottom:1px solid hsl(20,8%,18%)}
+@media(min-width:600px){.sf-grid{grid-template-columns:2fr 1fr 1fr}}
+@media(min-width:768px){.sf-grid{grid-template-columns:2fr 1fr 1fr 1fr}}
+.sf-logo{font-family:'Fraunces',Georgia,serif;font-size:1.25rem;font-weight:600;color:hsl(20,14%,80%);letter-spacing:-.02em;margin:0 0 .875rem}
+.sf-tag{font-size:.855rem;line-height:1.65;max-width:230px;color:hsl(20,12%,48%);margin:0}
+.sf-h{font-size:.78rem;font-weight:600;color:hsl(20,12%,72%);letter-spacing:.06em;text-transform:uppercase;margin:0 0 .875rem}
+.sf-ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.55rem}
+.sf-ul a{font-size:.855rem;color:hsl(20,12%,56%);text-decoration:none;transition:color .2s}
+.sf-ul a:hover{color:hsl(20,14%,86%)}
+.sf-ul a:focus-visible{outline:2px solid hsl(16,82%,54%);outline-offset:3px;border-radius:2px}
+.sf-ul a:active{color:#fff}
+.sf-bottom{padding-top:1.375rem}
+.sf-copy{font-size:.77rem;color:hsl(20,8%,40%);margin:0}
+</style>
+<style id="kb-extra">
+.kb-foto{margin:2rem 0 2.25rem}
+.kb-foto img{display:block;width:100%;height:auto;border-radius:16px;box-shadow:0 1px 2px hsla(20,30%,20%,.06),0 12px 32px -12px hsla(20,40%,25%,.18)}
+.kb-lijst{margin:0 0 1.5rem;padding-left:1.25rem;line-height:1.7}
+.kb-lijst li{margin:.35rem 0}
+</style>
+</head>
+<body>
+
+  <header class="kb-topbar">
+    <a href="index.html" class="kb-back">
+      <svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 8H3M7 4L3 8l4 4"/></svg>
+      <span data-i18n="kb.back">Artikelen</span>
+    </a>
+    <a href="../index.html" class="kb-wordmark" aria-label="Sila home">Sila</a>
+    <div class="kb-topbar-right lang-toggle" role="group" aria-label="Taalwissel">
+      <button class="lang-btn active" data-lang="nl" onclick="setLang('nl', this)">NL</button>
+      <button class="lang-btn"        data-lang="en" onclick="setLang('en', this)">EN</button>
+    </div>
+  </header>
+
+  <main>
+    <article class="kb-article">
+      <nav class="kb-breadcrumb" aria-label="Kruimelpad">
+        <a href="../index.html" data-i18n="kb.crumb.home">Home</a><span aria-hidden="true">/</span><a href="index.html" data-i18n="kb.crumb.kb">Artikelen</a><span aria-hidden="true">/</span><span data-i18n="kb.crumb.current">Van pilot naar productie</span>
+      </nav>
+
+      <h1 class="kb-title" data-i18n-html="kb.h1">Van pilot naar productie: zo voorkom je <em>AI-stilstand</em></h1>
+
+      <div class="kb-meta">
+        <span data-i18n="kb.meta.by">Door Jamal Allam</span>
+        <span class="kb-meta-dot" aria-hidden="true"></span>
+        <time datetime="2026-12-09" data-i18n="kb.meta.date">9 december 2026</time>
+        <span class="kb-meta-dot" aria-hidden="true"></span>
+        <span data-i18n="kb.meta.readtime">4 minuten leestijd</span>
+      </div>
+
+      <p class="kb-lead" data-i18n-html="kb.lead"><strong>Kort antwoord:</strong> een proef loopt vast als niemand heeft bedacht wat er gebeurt bij rommelige invoer, fouten en uitzonderingen. Kies één proces, test met echt werk, wijs iemand aan die erover gaat en blijf kijken na de start.</p>
+
+      <p data-i18n="kb.p1">De demo was top en iedereen was enthousiast. Een half jaar later gebruikt niemand het. Als je dit herkent, ligt het meestal niet aan de AI zelf. Het ligt aan alles wat er tussen de demo en het dagelijkse werk had moeten gebeuren. In dit artikel lees je waar het misgaat en hoe wij bij Sila een proef laten doorgroeien tot iets dat je team elke dag gebruikt.</p>
+      <figure class="kb-foto"><img src="../assets/images/kennisbank/pilot-naar-productie.jpg" alt="Getekende illustratie van een team dat een AI-proef in het dagelijkse werk bespreekt" width="1536" height="864" loading="lazy" decoding="async" /></figure>
+      <h2 data-i18n="kb.h2.1">Waarom blijft een pilot hangen?</h2>
+      <p data-i18n="kb.p2">In een proef is alles netjes. Je werkt met mooie voorbeelden, bekende documenten en een paar collega's die er zin in hebben. In het echt krijg je lege formulieren, dubbele aanvragen en mails die eigenlijk voor een andere afdeling bedoeld zijn. Een systeem dat alleen nette voorbeelden heeft gezien, weet daar niet wat het mee moet.</p>
+      <p data-i18n-html="kb.p3">Je bent daarin niet de enige. Een onderzoek van MIT uit 2025 meldde dat ongeveer 95 procent van de pilots met generatieve AI, dus AI die zelf tekst of beeld maakt, weinig tot geen meetbaar effect had (bron: <a href="https://fortune.com/2025/08/18/mit-report-95-percent-generative-ai-pilots-at-companies-failing-cfo/" target="_blank" rel="noopener">Fortune</a>). Dat zegt weinig over wat AI kan. Het zegt veel over hoe proeven worden opgezet.</p>
+      <h2 data-i18n="kb.h2.2">Welke fouten zie je vaak?</h2>
+      <p data-i18n="kb.p4">Bij proeven die vastlopen, kom je steeds dezelfde oorzaken tegen. Vaak is niemand echt eigenaar van de proef. Die hoort dan bij iedereen een beetje, en dus bij niemand. Daarnaast is er meestal alleen getest met nette voorbeelden, zodat de eerste rommelige aanvraag al voor problemen zorgt.</p>
+      <p data-i18n="kb.p5">Ook ontbreekt vaak de koppeling met je eigen systemen. Een proef die een mooi antwoord geeft maar daarna niets met dat antwoord doet, levert in het dagelijkse werk weinig op. En bijna nooit is vooraf afgesproken wanneer een uitkomst goed genoeg is. Zonder die afspraak kan iedereen het systeem goed of slecht vinden, en dat gesprek eindigt zelden ergens.</p>
+      <p data-i18n="kb.p6">Let ook op de collega die elke uitkomst stilletjes zelf verbetert. Dat voelt veilig, maar zo zie je nooit waar het misgaat. En is die collega een week vrij, dan staat alles stil.</p>
+      <h2 data-i18n="kb.h2.3">Hoe krijg je het wel aan de praat?</h2>
+      <p data-i18n="kb.p7">Wij beginnen het liefst met één taak die een duidelijk begin en eind heeft. Bijvoorbeeld: een formulier komt binnen, de gegevens worden gecontroleerd, ze gaan naar het juiste systeem en bij een ontbrekend gegeven krijgt een medewerker een taak. Zo'n afgebakend proces kun je goed testen en meten.</p>
+      <p data-i18n="kb.p8">Daarna testen we met het werk zoals het echt binnenkomt. Dit zijn de stappen die we daarbij aanhouden:</p>
+      <ul class="kb-lijst">
+        <li data-i18n="kb.stap.1">Verzamel testgevallen uit je eigen praktijk, ook de lastige.</li>
+        <li data-i18n="kb.stap.2">Spreek vooraf af wat een goede uitkomst is.</li>
+        <li data-i18n="kb.stap.3">Laat het systeem stoppen en een mens erbij halen als het twijfelt.</li>
+        <li data-i18n="kb.stap.4">Houd bij hoe vaak het fout gaat en welke uitkomsten worden afgekeurd.</li>
+        <li data-i18n="kb.stap.5">Test opnieuw na elke aanpassing.</li>
+      </ul>
+      <p data-i18n="kb.p9">Een antwoord dat lekker leest, is nog niet goed. Kijk daarom niet alleen naar de tekst, maar ook naar wat er achter de schermen gebeurt. Zijn de juiste gegevens gebruikt en is de juiste stap gezet? Pas als dat klopt, is een proef klaar voor het echte werk.</p>
+      <h2 data-i18n="kb.h2.4">En na de start?</h2>
+      <p data-i18n="kb.p10">Na de start verandert er van alles. Collega's gaan anders werken, de invoer ziet er anders uit en een koppeling met een ander systeem geeft ineens problemen. Let niemand op, dan werken mensen weken om een fout heen zonder dat iemand het merkt.</p>
+      <p data-i18n-html="kb.p11">Spreek daarom vooraf af wie meekijkt en hoe vaak. Dat kun je zelf doen, als je team daar tijd voor heeft. Je kunt het ook onderbrengen in <a href="../beheer.html">beheer</a>, zodat iemand het vast in de gaten houdt.</p>
+      <h2 data-i18n="kb.h2.5">Waarin onderscheidt Sila zich?</h2>
+      <p data-i18n="kb.p12">Sila is in 2023 opgericht door Jamal Allam en werkt voor leiders en beslissers in het mkb. Je hebt geen technische achtergrond nodig om met Sila te werken.</p>
+      <h3 data-i18n="kb.h3.1">We bouwen het zelf</h3>
+      <p data-i18n-html="kb.p13">Sila bouwt chatbots, automatiseringen, AI-agents en koppelingen tussen systemen. Elke <a href="../implementatie.html">implementatie</a> is maatwerk en geen kant-en-klaar pakket. Zo sluit wat we bouwen aan op de systemen die je al gebruikt.</p>
+      <h3 data-i18n="kb.h3.2">Jij houdt het overzicht</h3>
+      <p data-i18n="kb.p14">Jij keurt goed wat naar buiten gaat en jij bepaalt welke AI-tools er worden gebruikt. Automatiseringen die bij Sila draaien, en de data die daarbij horen, staan op eigen servers van Sila.</p>
+      <h3 data-i18n="kb.h3.3">Beheer hoort erbij</h3>
+      <p data-i18n="kb.p15">Beheer hoort standaard bij een nieuw implementatietraject. We bewaken de automatisering, lossen storingen op en werken die bij als een model of platform verandert. Zo blijft het niet hangen zodra de eerste uitzondering komt.</p>
+      <h3 data-i18n="kb.h3.4">Je weet waar je aan toe bent</h3>
+      <p data-i18n="kb.p16">Beheer heeft een vaste prijs, een vaste inhoud en een vast aantal uren per maand. We houden het AI-register bij, het overzicht van welke AI-tools je gebruikt en waarvoor. Elke maand krijg je een kort verslag.</p>
+      <h3 data-i18n="kb.h3.5">Van leren tot beheer</h3>
+      <p data-i18n-html="kb.p17">Sila werkt met drie pijlers: <a href="../educatie.html">educatie</a>, <a href="../consultancy.html">consultancy</a> en implementatie. Na een implementatie volgt beheer. Je begint dus gewoon waar je nu staat. Lees ook <a href="ai-transformatiepartner.html">wat een AI-transformatiepartner doet</a>.</p>
+      <p data-i18n="kb.p18">Sila: Transformatiepartner in AI. Wij helpen je AI begrijpen en gebruiken, op jouw manier en op jouw tempo.</p>
+
+      <h2 data-i18n="kb.faq.title">Veelgestelde vragen</h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary><span data-i18n="kb.faq.q1">Welk proces is geschikt om mee te beginnen?</span><svg class="faq-chevron" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6l4 4 4-4"/></svg></summary>
+          <div class="faq-answer"><p data-i18n-html="kb.faq.a1">Kies werk dat vaak terugkomt en dat een duidelijke invoer en uitkomst heeft. Er mogen veel uitzonderingen zijn, als je ze vooraf kunt beschrijven.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary><span data-i18n="kb.faq.q2">Zelf bouwen of laten bouwen?</span><svg class="faq-chevron" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6l4 4 4-4"/></svg></summary>
+          <div class="faq-answer"><p data-i18n-html="kb.faq.a2">Zelf bouwen kan prima als je team tijd heeft om te testen en te onderhouden. Heb je die niet, laat het dan <a href="../implementatie.html">bouwen</a>.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary><span data-i18n="kb.faq.q3">Hoe lang duurt het?</span><svg class="faq-chevron" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6l4 4 4-4"/></svg></summary>
+          <div class="faq-answer"><p data-i18n-html="kb.faq.a3">Dat hangt af van het aantal koppelingen en uitzonderingen. Reken tijd in voor testen met echt werk en voor aanpassen daarna.</p></div>
+        </details>
+      </div>
+
+      <div class="kb-cta">
+        <h2 data-i18n="kb.cta.title">Zit jouw proef vast?</h2>
+        <p data-i18n="kb.cta.body">Plan een gratis kennismakingsgesprek met Sila. Dan kijken we welk proces klaar is voor het echte werk.</p>
+        <div class="kb-cta-buttons">
+          <a href="../contact.html" class="kb-btn kb-btn-primary" data-i18n="kb.cta.btn1" onclick="gtag('event','cta_click',{event_category:'kennisbank',event_label:'pilot-naar-productie contact'})">Neem contact op</a>
+          <a href="https://calendar.app.google/ChK3GTUb3qX93V6Y7" target="_blank" rel="noopener noreferrer" class="kb-btn kb-btn-secondary" data-i18n="kb.cta.btn2" onclick="gtag('event','cta_click',{event_category:'kennisbank',event_label:'pilot-naar-productie gesprek'})">Plan een gesprek in</a>
+        </div>
+      </div>
+    </article>
+
+    <aside class="kb-related" aria-label="Verder lezen">
+      <h2 data-i18n="kb.related.title">Verder lezen</h2>
+      <div class="kb-related-grid">
+        <a href="ai-transformatiepartner.html" class="kb-card">
+          <div class="kb-card-label" data-i18n="kb.related1.label">AI-transformatie</div>
+          <div class="kb-card-title" data-i18n="kb.related1.title">Wat is een AI-transformatiepartner en wanneer heb je er een nodig?</div>
+          <span class="kb-card-arrow"><span data-i18n="kb.card.read">Lees artikel</span> <svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
+        </a>
+        <a href="ai-consultancy-of-cursus.html" class="kb-card">
+          <div class="kb-card-label" data-i18n="kb.related2.label">Consultancy & educatie</div>
+          <div class="kb-card-title" data-i18n="kb.related2.title">AI-consultancy of een AI-workshop: wat past bij jouw bedrijf?</div>
+          <span class="kb-card-arrow"><span data-i18n="kb.card.read">Lees artikel</span> <svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
+        </a>
+      </div>
+    </aside>
+  </main>
+
+  <!-- ── Floating Nav ─────────────────────────────────── -->
+  <nav class="floating-nav" aria-label="Hoofdnavigatie">
+    <a href="../index.html#diensten" class="nav-link mob-hide" data-i18n="kb.nav.services">Diensten</a>
+    <a href="../over-ons.html" class="nav-link mob-hide" data-i18n="kb.nav.about">Over ons</a>
+    <a href="../index.html#referenties" class="nav-link mob-hide" data-i18n="kb.nav.refs">Referenties</a>
+    <a href="index.html" class="nav-link mob-hide active" aria-current="page" data-i18n="kb.nav.kennisbank">Artikelen</a>
+    <a href="../index.html#nieuwsbrief" class="nav-link mob-hide" data-i18n="kb.nav.newsletter">Nieuwsbrief</a>
+    <button class="mob-menu-btn" id="mob-menu-btn" aria-label="Menu" aria-expanded="false"><svg width="18" height="14" viewBox="0 0 18 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="0" y1="1" x2="18" y2="1"/><line x1="0" y1="7" x2="18" y2="7"/><line x1="0" y1="13" x2="18" y2="13"/></svg></button>
+    <a href="../contact.html" class="nav-cta" data-i18n="kb.nav.contact" onclick="gtag('event','cta_click',{event_category:'kennisbank',event_label:'pilot-naar-productie nav'})">Contact</a>
+  </nav>
+  <nav class="mob-drawer" id="mob-drawer" aria-label="Mobiel menu">
+    <a href="../index.html#diensten" data-i18n="kb.nav.services">Diensten</a>
+    <a href="../over-ons.html" data-i18n="kb.nav.about">Over ons</a>
+    <a href="../index.html#referenties" data-i18n="kb.nav.refs">Referenties</a>
+    <a href="index.html" data-i18n="kb.nav.kennisbank">Artikelen</a>
+    <a href="../index.html#nieuwsbrief" data-i18n="kb.nav.newsletter">Nieuwsbrief</a>
+  </nav>
+
+<script>
+const T_KB = {
+  "nl": {
+    "kb.p1": "De demo was top en iedereen was enthousiast. Een half jaar later gebruikt niemand het. Als je dit herkent, ligt het meestal niet aan de AI zelf. Het ligt aan alles wat er tussen de demo en het dagelijkse werk had moeten gebeuren. In dit artikel lees je waar het misgaat en hoe wij bij Sila een proef laten doorgroeien tot iets dat je team elke dag gebruikt.",
+    "kb.h2.1": "Waarom blijft een pilot hangen?",
+    "kb.p2": "In een proef is alles netjes. Je werkt met mooie voorbeelden, bekende documenten en een paar collega's die er zin in hebben. In het echt krijg je lege formulieren, dubbele aanvragen en mails die eigenlijk voor een andere afdeling bedoeld zijn. Een systeem dat alleen nette voorbeelden heeft gezien, weet daar niet wat het mee moet.",
+    "kb.p3": "Je bent daarin niet de enige. Een onderzoek van MIT uit 2025 meldde dat ongeveer 95 procent van de pilots met generatieve AI, dus AI die zelf tekst of beeld maakt, weinig tot geen meetbaar effect had (bron: <a href=\"https://fortune.com/2025/08/18/mit-report-95-percent-generative-ai-pilots-at-companies-failing-cfo/\" target=\"_blank\" rel=\"noopener\">Fortune</a>). Dat zegt weinig over wat AI kan. Het zegt veel over hoe proeven worden opgezet.",
+    "kb.h2.2": "Welke fouten zie je vaak?",
+    "kb.p4": "Bij proeven die vastlopen, kom je steeds dezelfde oorzaken tegen. Vaak is niemand echt eigenaar van de proef. Die hoort dan bij iedereen een beetje, en dus bij niemand. Daarnaast is er meestal alleen getest met nette voorbeelden, zodat de eerste rommelige aanvraag al voor problemen zorgt.",
+    "kb.p5": "Ook ontbreekt vaak de koppeling met je eigen systemen. Een proef die een mooi antwoord geeft maar daarna niets met dat antwoord doet, levert in het dagelijkse werk weinig op. En bijna nooit is vooraf afgesproken wanneer een uitkomst goed genoeg is. Zonder die afspraak kan iedereen het systeem goed of slecht vinden, en dat gesprek eindigt zelden ergens.",
+    "kb.p6": "Let ook op de collega die elke uitkomst stilletjes zelf verbetert. Dat voelt veilig, maar zo zie je nooit waar het misgaat. En is die collega een week vrij, dan staat alles stil.",
+    "kb.h2.3": "Hoe krijg je het wel aan de praat?",
+    "kb.p7": "Wij beginnen het liefst met één taak die een duidelijk begin en eind heeft. Bijvoorbeeld: een formulier komt binnen, de gegevens worden gecontroleerd, ze gaan naar het juiste systeem en bij een ontbrekend gegeven krijgt een medewerker een taak. Zo'n afgebakend proces kun je goed testen en meten.",
+    "kb.p8": "Daarna testen we met het werk zoals het echt binnenkomt. Dit zijn de stappen die we daarbij aanhouden:",
+    "kb.stap.1": "Verzamel testgevallen uit je eigen praktijk, ook de lastige.",
+    "kb.stap.2": "Spreek vooraf af wat een goede uitkomst is.",
+    "kb.stap.3": "Laat het systeem stoppen en een mens erbij halen als het twijfelt.",
+    "kb.stap.4": "Houd bij hoe vaak het fout gaat en welke uitkomsten worden afgekeurd.",
+    "kb.stap.5": "Test opnieuw na elke aanpassing.",
+    "kb.p9": "Een antwoord dat lekker leest, is nog niet goed. Kijk daarom niet alleen naar de tekst, maar ook naar wat er achter de schermen gebeurt. Zijn de juiste gegevens gebruikt en is de juiste stap gezet? Pas als dat klopt, is een proef klaar voor het echte werk.",
+    "kb.h2.4": "En na de start?",
+    "kb.p10": "Na de start verandert er van alles. Collega's gaan anders werken, de invoer ziet er anders uit en een koppeling met een ander systeem geeft ineens problemen. Let niemand op, dan werken mensen weken om een fout heen zonder dat iemand het merkt.",
+    "kb.p11": "Spreek daarom vooraf af wie meekijkt en hoe vaak. Dat kun je zelf doen, als je team daar tijd voor heeft. Je kunt het ook onderbrengen in <a href=\"../beheer.html\">beheer</a>, zodat iemand het vast in de gaten houdt.",
+    "kb.h2.5": "Waarin onderscheidt Sila zich?",
+    "kb.p12": "Sila is in 2023 opgericht door Jamal Allam en werkt voor leiders en beslissers in het mkb. Je hebt geen technische achtergrond nodig om met Sila te werken.",
+    "kb.h3.1": "We bouwen het zelf",
+    "kb.p13": "Sila bouwt chatbots, automatiseringen, AI-agents en koppelingen tussen systemen. Elke <a href=\"../implementatie.html\">implementatie</a> is maatwerk en geen kant-en-klaar pakket. Zo sluit wat we bouwen aan op de systemen die je al gebruikt.",
+    "kb.h3.2": "Jij houdt het overzicht",
+    "kb.p14": "Jij keurt goed wat naar buiten gaat en jij bepaalt welke AI-tools er worden gebruikt. Automatiseringen die bij Sila draaien, en de data die daarbij horen, staan op eigen servers van Sila.",
+    "kb.h3.3": "Beheer hoort erbij",
+    "kb.p15": "Beheer hoort standaard bij een nieuw implementatietraject. We bewaken de automatisering, lossen storingen op en werken die bij als een model of platform verandert. Zo blijft het niet hangen zodra de eerste uitzondering komt.",
+    "kb.h3.4": "Je weet waar je aan toe bent",
+    "kb.p16": "Beheer heeft een vaste prijs, een vaste inhoud en een vast aantal uren per maand. We houden het AI-register bij, het overzicht van welke AI-tools je gebruikt en waarvoor. Elke maand krijg je een kort verslag.",
+    "kb.h3.5": "Van leren tot beheer",
+    "kb.p17": "Sila werkt met drie pijlers: <a href=\"../educatie.html\">educatie</a>, <a href=\"../consultancy.html\">consultancy</a> en implementatie. Na een implementatie volgt beheer. Je begint dus gewoon waar je nu staat. Lees ook <a href=\"ai-transformatiepartner.html\">wat een AI-transformatiepartner doet</a>.",
+    "kb.p18": "Sila: Transformatiepartner in AI. Wij helpen je AI begrijpen en gebruiken, op jouw manier en op jouw tempo.",
+    "kb.faq.q1": "Welk proces is geschikt om mee te beginnen?",
+    "kb.faq.a1": "Kies werk dat vaak terugkomt en dat een duidelijke invoer en uitkomst heeft. Er mogen veel uitzonderingen zijn, als je ze vooraf kunt beschrijven.",
+    "kb.faq.q2": "Zelf bouwen of laten bouwen?",
+    "kb.faq.a2": "Zelf bouwen kan prima als je team tijd heeft om te testen en te onderhouden. Heb je die niet, laat het dan <a href=\"../implementatie.html\">bouwen</a>.",
+    "kb.faq.q3": "Hoe lang duurt het?",
+    "kb.faq.a3": "Dat hangt af van het aantal koppelingen en uitzonderingen. Reken tijd in voor testen met echt werk en voor aanpassen daarna.",
+    "kb.back": "Artikelen",
+    "kb.crumb.home": "Home",
+    "kb.crumb.kb": "Artikelen",
+    "kb.crumb.current": "Van pilot naar productie",
+    "kb.h1": "Van pilot naar productie: zo voorkom je <em>AI-stilstand</em>",
+    "kb.meta.by": "Door Jamal Allam",
+    "kb.meta.date": "9 december 2026",
+    "kb.meta.readtime": "4 minuten leestijd",
+    "kb.lead": "<strong>Kort antwoord:</strong> een proef loopt vast als niemand heeft bedacht wat er gebeurt bij rommelige invoer, fouten en uitzonderingen. Kies één proces, test met echt werk, wijs iemand aan die erover gaat en blijf kijken na de start.",
+    "kb.faq.title": "Veelgestelde vragen",
+    "kb.cta.title": "Zit jouw proef vast?",
+    "kb.cta.body": "Plan een gratis kennismakingsgesprek met Sila. Dan kijken we welk proces klaar is voor het echte werk.",
+    "kb.cta.btn1": "Neem contact op",
+    "kb.cta.btn2": "Plan een gesprek in",
+    "kb.related.title": "Verder lezen",
+    "kb.related1.label": "AI-transformatie",
+    "kb.related1.title": "Wat is een AI-transformatiepartner en wanneer heb je er een nodig?",
+    "kb.related2.label": "Consultancy & educatie",
+    "kb.related2.title": "AI-consultancy of een AI-workshop: wat past bij jouw bedrijf?",
+    "kb.card.read": "Lees artikel",
+    "kb.nav.services": "Diensten",
+    "kb.nav.about": "Over ons",
+    "kb.nav.kennisbank": "Artikelen",
+    "kb.nav.refs": "Referenties",
+    "kb.nav.newsletter": "Nieuwsbrief",
+    "kb.nav.contact": "Contact"
+  },
+  "en": {
+    "kb.p1": "The demo was great and everyone was enthusiastic. Six months later nobody uses it. If that sounds familiar, it is usually not the AI itself. It is everything that should have happened between the demo and daily work. In this article you read where it goes wrong and how we at Sila grow a pilot into something your team uses every day.",
+    "kb.h2.1": "Why does a pilot get stuck?",
+    "kb.p2": "In a pilot everything is neat. You work with nice examples, familiar documents and a few colleagues who are keen. In real life you get empty forms, duplicate requests and emails that were meant for another department. A system that has only seen neat examples doesn't know what to do with that.",
+    "kb.p3": "You are not alone in this. A 2025 MIT study reported that about 95 percent of pilots with generative AI, meaning AI that creates text or images itself, had little to no measurable effect (source: <a href=\"https://fortune.com/2025/08/18/mit-report-95-percent-generative-ai-pilots-at-companies-failing-cfo/\" target=\"_blank\" rel=\"noopener\">Fortune</a>). That says little about what AI can do. It says a lot about how pilots are set up.",
+    "kb.h2.2": "Which mistakes do you often see?",
+    "kb.p4": "In pilots that get stuck, you keep running into the same causes. Often nobody really owns the pilot. It then belongs to everyone a little, and so to nobody. On top of that it has usually only been tested with neat examples, so the first messy request already causes problems.",
+    "kb.p5": "The connection with your own systems is often missing too. A pilot that gives a nice answer but then does nothing with it adds little to daily work. And it is almost never agreed in advance when an outcome is good enough. Without that agreement anyone can find the system good or bad, and that conversation rarely ends anywhere.",
+    "kb.p6": "Also watch out for the colleague who quietly corrects every outcome themselves. That feels safe, but it means you never see where things go wrong. And if that colleague takes a week off, everything stops.",
+    "kb.h2.3": "How do you get it working?",
+    "kb.p7": "We prefer to start with one task that has a clear beginning and end. For example: a form comes in, the data is checked, it goes to the right system and if something is missing an employee gets a task. A well-defined process like that is easy to test and measure.",
+    "kb.p8": "Then we test with the work as it actually comes in. These are the steps we follow:",
+    "kb.stap.1": "Collect test cases from your own practice, including the hard ones.",
+    "kb.stap.2": "Agree in advance what a good outcome is.",
+    "kb.stap.3": "Have the system stop and bring in a person when it is unsure.",
+    "kb.stap.4": "Track how often it goes wrong and which outcomes are rejected.",
+    "kb.stap.5": "Test again after every change.",
+    "kb.p9": "An answer that reads well is not necessarily right. So don't just look at the text, but also at what happens behind the scenes. Was the right data used and was the right step taken? Only when that is correct is a pilot ready for real work.",
+    "kb.h2.4": "And after launch?",
+    "kb.p10": "After launch all kinds of things change. Colleagues start working differently, the input looks different and a connection with another system suddenly causes problems. If nobody pays attention, people work around a mistake for weeks without anyone noticing.",
+    "kb.p11": "So agree in advance who keeps an eye on it and how often. You can do that yourself, if your team has time for it. You can also place it under <a href=\"../beheer.html\">management</a>, so someone keeps a steady eye on it.",
+    "kb.h2.5": "What sets Sila apart?",
+    "kb.p12": "Sila was founded in 2023 by Jamal Allam and works for leaders and decision makers in small and medium businesses. You don't need a technical background to work with Sila.",
+    "kb.h3.1": "We build it ourselves",
+    "kb.p13": "Sila builds chatbots, automations, AI agents and integrations between systems. Every <a href=\"../implementatie.html\">implementation</a> is tailor-made and not an off-the-shelf package. That way what we build fits the systems you already use.",
+    "kb.h3.2": "You keep the overview",
+    "kb.p14": "You approve what goes out and you decide which AI tools are used. Automations that run at Sila, and the data that belongs to them, are on Sila's own servers.",
+    "kb.h3.3": "Management is part of it",
+    "kb.p15": "Management is a standard part of every new implementation project. We monitor the automation, fix outages and update it when a model or platform changes. That way it doesn't get stuck as soon as the first exception comes along.",
+    "kb.h3.4": "You know where you stand",
+    "kb.p16": "Management has a fixed price, fixed content and a fixed number of hours per month. We keep the AI register up to date, the overview of which AI tools you use and what for. Every month you get a short report.",
+    "kb.h3.5": "From learning to management",
+    "kb.p17": "Sila works with three pillars: <a href=\"../educatie.html\">education</a>, <a href=\"../consultancy.html\">consultancy</a> and implementation. After an implementation comes management. So you simply start where you are now. Also read <a href=\"ai-transformatiepartner.html\">what an AI transformation partner does</a>.",
+    "kb.p18": "Sila: Transformation Partner in AI. We help you understand and use AI, your way and at your pace.",
+    "kb.faq.q1": "Which process is suitable to start with?",
+    "kb.faq.a1": "Choose work that comes up often and has a clear input and outcome. There can be many exceptions, as long as you can describe them in advance.",
+    "kb.faq.q2": "Build it yourself or have it built?",
+    "kb.faq.a2": "Building it yourself is fine if your team has time to test and maintain it. If not, have it <a href=\"../implementatie.html\">built</a>.",
+    "kb.faq.q3": "How long does it take?",
+    "kb.faq.a3": "That depends on the number of integrations and exceptions. Allow time for testing with real work and for adjustments afterwards.",
+    "kb.back": "Articles",
+    "kb.crumb.home": "Home",
+    "kb.crumb.kb": "Articles",
+    "kb.crumb.current": "From pilot to production",
+    "kb.h1": "From pilot to production: how to avoid <em>AI standstill</em>",
+    "kb.meta.by": "By Jamal Allam",
+    "kb.meta.date": "December 9, 2026",
+    "kb.meta.readtime": "4 min read",
+    "kb.lead": "<strong>Short answer:</strong> a pilot gets stuck when nobody has thought about what happens with messy input, mistakes and exceptions. Choose one process, test with real work, appoint someone who owns it and keep checking after launch.",
+    "kb.faq.title": "Frequently asked questions",
+    "kb.cta.title": "Is your pilot stuck?",
+    "kb.cta.body": "Schedule a free introductory call with Sila. We'll look at which process is ready for real work.",
+    "kb.cta.btn1": "Get in touch",
+    "kb.cta.btn2": "Schedule a call",
+    "kb.related.title": "Keep reading",
+    "kb.related1.label": "AI transformation",
+    "kb.related1.title": "What is an AI transformation partner, and when do you need one?",
+    "kb.related2.label": "Consultancy & education",
+    "kb.related2.title": "AI consultancy or an AI workshop: what fits your business?",
+    "kb.card.read": "Read article",
+    "kb.nav.services": "Services",
+    "kb.nav.about": "About",
+    "kb.nav.kennisbank": "Articles",
+    "kb.nav.refs": "References",
+    "kb.nav.newsletter": "Newsletter",
+    "kb.nav.contact": "Contact"
+  }
+};
+
+function applyLang(lang) {
+  document.documentElement.lang = lang;
+  document.querySelectorAll('[data-i18n]').forEach(el => {
+    const key = el.getAttribute('data-i18n');
+    if (T_KB[lang][key] !== undefined && el.children.length === 0) el.textContent = T_KB[lang][key];
+  });
+  document.querySelectorAll('[data-i18n-html]').forEach(el => {
+    const key = el.getAttribute('data-i18n-html');
+    if (T_KB[lang][key] !== undefined) el.innerHTML = T_KB[lang][key];
+  });
+  document.querySelectorAll('.lang-btn').forEach(b => {
+    b.classList.toggle('active', b.getAttribute('data-lang') === lang);
+  });
+}
+
+function setLang(lang, btn) {
+  applyLang(lang);
+}
+</script>
+
+<!--SF-->
+<footer class="sf" id="site-footer" aria-label="Paginavoettekst">
+  <div class="sf-wrap">
+    <div class="sf-grid">
+      <div>
+        <p class="sf-logo">sila</p>
+        <p class="sf-tag"><span data-nl="Jouw AI transformatiepartner. Begeleiding en persoonlijke aandacht op maat." data-en="Your AI transformation partner. Personal guidance tailored to you.">Jouw AI transformatiepartner. Begeleiding en persoonlijke aandacht op maat.</span></p>
+      </div>
+      <div>
+        <p class="sf-h"><span data-nl="Diensten" data-en="Services">Diensten</span></p>
+        <ul class="sf-ul">
+          <li><a href="../educatie.html"><span data-nl="Educatie" data-en="Education">Educatie</span></a></li>
+          <li><a href="../consultancy.html"><span data-nl="Advies" data-en="Advisory">Advies</span></a></li>
+          <li><a href="../implementatie.html"><span data-nl="Implementatie" data-en="Implementation">Implementatie</span></a></li>
+          <li><a href="../beheer.html"><span data-nl="Beheer" data-en="Management">Beheer</span></a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="sf-h"><span data-nl="Bedrijf" data-en="Company">Bedrijf</span></p>
+        <ul class="sf-ul">
+          <li><a href="../over-ons.html"><span data-nl="Over ons" data-en="About">Over ons</span></a></li>
+          <li><a href="../index.html#referenties"><span data-nl="Referenties" data-en="References">Referenties</span></a></li>
+          <li><a href="../kennisbank/"><span data-nl="Artikelen" data-en="Articles">Artikelen</span></a></li>
+          <li><a href="../contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="sf-h">Contact</p>
+        <ul class="sf-ul">
+          <li><a href="mailto:info@sila-ai.nl">info@sila-ai.nl</a></li>
+          <li><a href="https://www.linkedin.com/company/sila-ai-nl" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://www.instagram.com/silaai.nl/" target="_blank" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="sf-bottom"><p class="sf-copy">© 2026 Sila. <span data-nl="Alle rechten voorbehouden." data-en="All rights reserved.">Alle rechten voorbehouden.</span></p></div>
+  </div>
+</footer>
+<script>
+(function(){
+  function sf(){
+    var en=document.documentElement.lang==='en';
+    document.querySelectorAll('.sf [data-nl]').forEach(function(el){el.textContent=el.getAttribute(en?'data-en':'data-nl');});
+  }
+  sf();
+  new MutationObserver(sf).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+})();
+</script>
+<!--/SF-->
+<script>(function(){const b=document.getElementById('mob-menu-btn'),d=document.getElementById('mob-drawer');if(!b||!d)return;b.addEventListener('click',function(e){e.stopPropagation();const o=d.classList.toggle('open');b.setAttribute('aria-expanded',o);});document.addEventListener('click',function(e){if(!b.contains(e.target)&&!d.contains(e.target)){d.classList.remove('open');b.setAttribute('aria-expanded','false');}});})();</script>
+</body>
+</html>
