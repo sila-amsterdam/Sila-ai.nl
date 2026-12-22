@@ -56,12 +56,13 @@
         "@type": "ItemList",
         "itemListElement": [
           { "@type": "ListItem", "position": 1, "url": "https://www.sila-ai.nl/kennisbank/ai-vaardig-team.html" },
-          { "@type": "ListItem", "position": 2, "url": "https://www.sila-ai.nl/kennisbank/pilot-naar-productie.html" },
-          { "@type": "ListItem", "position": 3, "url": "https://www.sila-ai.nl/kennisbank/ai-strategie-consultant.html" },
-          { "@type": "ListItem", "position": 4, "url": "https://www.sila-ai.nl/kennisbank/ai-bureau-kiezen.html" },
-          { "@type": "ListItem", "position": 5, "url": "https://www.sila-ai.nl/kennisbank/ai-consultancy-of-cursus.html" },
-          { "@type": "ListItem", "position": 6, "url": "https://www.sila-ai.nl/kennisbank/ai-automatisering-mkb.html" },
-          { "@type": "ListItem", "position": 7, "url": "https://www.sila-ai.nl/kennisbank/ai-transformatiepartner.html" }
+          { "@type": "ListItem", "position": 2, "url": "https://www.sila-ai.nl/kennisbank/ai-strategie-plan.html" },
+          { "@type": "ListItem", "position": 3, "url": "https://www.sila-ai.nl/kennisbank/pilot-naar-productie.html" },
+          { "@type": "ListItem", "position": 4, "url": "https://www.sila-ai.nl/kennisbank/ai-strategie-consultant.html" },
+          { "@type": "ListItem", "position": 5, "url": "https://www.sila-ai.nl/kennisbank/ai-bureau-kiezen.html" },
+          { "@type": "ListItem", "position": 6, "url": "https://www.sila-ai.nl/kennisbank/ai-consultancy-of-cursus.html" },
+          { "@type": "ListItem", "position": 7, "url": "https://www.sila-ai.nl/kennisbank/ai-automatisering-mkb.html" },
+          { "@type": "ListItem", "position": 8, "url": "https://www.sila-ai.nl/kennisbank/ai-transformatiepartner.html" }
         ]
       }
     ]
@@ -123,6 +124,13 @@
       <div class="kb-card-label" data-i18n="kb.card7.label">AI-vaardig team</div>
       <div class="kb-card-title" data-i18n="kb.card7.title">Een AI-vaardig team bouwen zonder dat iedereen developer wordt</div>
       <p class="kb-card-desc" data-i18n="kb.card7.desc">Welke vaardigheden een team nodig heeft, hoe je oefent met echt werk en welke afspraken helpen.</p>
+      <span class="kb-card-arrow"><span data-i18n="kb.card.read">Lees artikel</span> <svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
+    </a>
+
+    <a href="ai-strategie-plan.html" class="kb-card">
+      <div class="kb-card-label" data-i18n="kb.card8.label">AI-strategie</div>
+      <div class="kb-card-title" data-i18n="kb.card8.title">AI-strategie opstellen: van vaag doel naar concreet plan</div>
+      <p class="kb-card-desc" data-i18n="kb.card8.desc">Hoe je van een vaag AI-doel een eerste keuze maakt en zorgt dat je plan niet op papier blijft.</p>
       <span class="kb-card-arrow"><span data-i18n="kb.card.read">Lees artikel</span> <svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
     </a>
 
@@ -216,6 +224,9 @@ const T_KB = {
     'kb.card7.label': 'AI-vaardig team',
     'kb.card7.title': 'Een AI-vaardig team bouwen zonder dat iedereen developer wordt',
     'kb.card7.desc': 'Welke vaardigheden een team nodig heeft, hoe je oefent met echt werk en welke afspraken helpen.',
+    'kb.card8.label': 'AI-strategie',
+    'kb.card8.title': 'AI-strategie opstellen: van vaag doel naar concreet plan',
+    'kb.card8.desc': 'Hoe je van een vaag AI-doel een eerste keuze maakt en zorgt dat je plan niet op papier blijft.',
     'kb.card.read': 'Lees artikel',
     'kb.nav.services': 'Diensten',
     'kb.nav.about': 'Over ons',
@@ -250,6 +261,9 @@ const T_KB = {
     'kb.card7.label': 'AI-skilled team',
     'kb.card7.title': 'Building an AI-skilled team without turning everyone into a developer',
     'kb.card7.desc': 'Which skills a team needs, how to practise with real work and which agreements help.',
+    'kb.card8.label': 'AI strategy',
+    'kb.card8.title': 'Creating an AI strategy: from vague goal to concrete plan',
+    'kb.card8.desc': 'How to turn a vague AI goal into a first choice and keep your plan from staying on paper.',
     'kb.card.read': 'Read article',
     'kb.nav.services': 'Services',
     'kb.nav.about': 'About',
@@ -330,5 +344,6 @@ function setLang(lang, btn) {
 </script>
 <!--/SF-->
 <script>(function(){const b=document.getElementById('mob-menu-btn'),d=document.getElementById('mob-drawer');if(!b||!d)return;b.addEventListener('click',function(e){e.stopPropagation();const o=d.classList.toggle('open');b.setAttribute('aria-expanded',o);});document.addEventListener('click',function(e){if(!b.contains(e.target)&&!d.contains(e.target)){d.classList.remove('open');b.setAttribute('aria-expanded','false');}});})();</script>
+<script src="../assets/js/taal.js"></script>
 </body>
 </html>

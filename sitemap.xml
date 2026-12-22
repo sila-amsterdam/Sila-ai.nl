@@ -122,4 +122,12 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://www.sila-ai.nl/kennisbank/ai-vaardig-team.html"/>
   </url>
 
+  <url>
+    <loc>https://www.sila-ai.nl/kennisbank/ai-strategie-plan.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.sila-ai.nl/kennisbank/ai-strategie-plan.html"/>
+  </url>
+
 </urlset>

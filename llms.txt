@@ -113,6 +113,7 @@ Heldere artikelen over AI voor het Nederlandse MKB, geschreven door Jamal Allam.
 - [AI-strategie consultant: wanneer helpt die jouw bedrijf?](https://www.sila-ai.nl/kennisbank/ai-strategie-consultant.html): Wanneer een AI-strategie consultant helpt, hoe je kiest wat eerst komt, welke afspraken je maakt over AI-gebruik en hoe Sila advies combineert met bouwen en beheer.
 - [Van pilot naar productie: zo voorkom je AI-stilstand](https://www.sila-ai.nl/kennisbank/pilot-naar-productie.html): Waarom AI-pilots vastlopen, welke fouten vaak voorkomen, hoe je een proces test met echt werk en wat er na de start nodig is om het draaiend te houden.
 - [Een AI-vaardig team bouwen zonder dat iedereen developer wordt](https://www.sila-ai.nl/kennisbank/ai-vaardig-team.html): Welke vaardigheden een team nodig heeft om AI zonder programmeerkennis te gebruiken, hoe je oefent met echt werk en welke afspraken over controle en informatie helpen.
+- [AI-strategie opstellen: van vaag doel naar concreet plan](https://www.sila-ai.nl/kennisbank/ai-strategie-plan.html): Hoe je van een vaag AI-doel een eerste keuze maakt, hoe je risico en gegevens meeweegt, voorkomt dat een plan op papier blijft en welke fouten vaak voorkomen.
 
 Zie ook: [llms-full.txt](https://www.sila-ai.nl/llms-full.txt) voor de volledige tekst van alle kernpagina's.
 
@@ -133,3 +134,4 @@ Zie ook: [llms-full.txt](https://www.sila-ai.nl/llms-full.txt) voor de volledige
 - [AI-strategie consultant](https://www.sila-ai.nl/kennisbank/ai-strategie-consultant.html)
 - [Van pilot naar productie](https://www.sila-ai.nl/kennisbank/pilot-naar-productie.html)
 - [AI-vaardig team](https://www.sila-ai.nl/kennisbank/ai-vaardig-team.html)
+- [AI-strategie opstellen](https://www.sila-ai.nl/kennisbank/ai-strategie-plan.html)
