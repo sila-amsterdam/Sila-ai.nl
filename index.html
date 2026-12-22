@@ -2866,7 +2866,7 @@ function applyLang(lang) {
   document.querySelectorAll('[data-i18n]').forEach(el => {
     const key = el.getAttribute('data-i18n');
     if (T[lang][key] !== undefined) {
-      if (el.children.length === 0) {
+      if (el.children.length === 0 || el.querySelector('.lc')) {
         el.textContent = T[lang][key];
       }
     }
@@ -3187,7 +3187,7 @@ function closeMobMenu() {
     {
       name: 'Gunther Diouf',
       help: 'website + automatiseringen', helpEN: 'website + automations',
-      role: 'Eigenaar · HGB Schildersbedrijf',
+      role: 'Eigenaar · HGB Schildersbedrijf', roleEN: 'Owner · HGB Schildersbedrijf',
       quote: 'Jamal heeft mijn website helemaal vernieuwd: modern en passend bij een schildersbedrijf. Ook de offerteaanvragen zijn goed geautomatiseerd door Jamal. Ik krijg meteen een bericht, de klant krijgt een bevestiging en elke aanvraag komt automatisch in mijn CRM terecht. Jamal legt alles in gewone taal uit en reageert snel. Precies wat ik nodig had. Een aanrader!',
       quoteEN: 'Jamal completely renewed my website: modern and a good fit for a painting company. Jamal also automated our quote requests properly. I get a message right away, the customer gets a confirmation and every request lands automatically in my CRM. Jamal explains everything in plain language and responds quickly. Exactly what I needed. Highly recommended!',
       src: 'assets/images/Gunther-pak.png',
@@ -3210,7 +3210,7 @@ function closeMobMenu() {
           <img class="refs-avatar" src="${t.src}" alt="${t.name}" loading="lazy" width="48" height="48">
           <div style="flex:1;min-width:0;">
             <p class="refs-meta-name">${t.name}</p>
-            <p class="refs-meta-role">${t.role}</p>
+            <p class="refs-meta-role">${(l === 'en' && t.roleEN) ? t.roleEN : t.role}</p>
             <p class="refs-help"><span class="refs-help-k">${l === 'en' ? 'Helped with' : 'Geholpen met'}</span> <span class="refs-help-v">${(l === 'en' && t.helpEN) ? t.helpEN : t.help}<svg viewBox="0 0 120 10" preserveAspectRatio="none" aria-hidden="true"><path d="M2 6C22 2 40 9 62 5C84 1 100 8 118 4"/></svg></span></p>
           </div>
           <div class="refs-stars" aria-label="${starsLabel}">
@@ -4504,5 +4504,6 @@ setTimeout(() => {
   setTimeout(function(){split();onScroll()},600);
 })();
 </script>
+<script src="assets/js/taal.js"></script>
 </body>
 </html>

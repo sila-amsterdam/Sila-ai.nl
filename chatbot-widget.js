@@ -66,7 +66,9 @@
       today:            'Vandaag',
       demoLabel:        'Demo aanvragen',
       contactLabel:     'Contact',
-      howtoLabel:       'Hoe werkt het?'
+      howtoLabel:       'Hoe werkt het?',
+      messages:         'Berichten',
+      reachUs:          'Je kunt ons bereiken via:'
     },
     en: {
       placeholder:      'Type a message...',
@@ -81,7 +83,10 @@
       today:            'Today',
       demoLabel:        'Request demo',
       contactLabel:     'Contact',
-      howtoLabel:       'How does it work?'
+      howtoLabel:       'How does it work?',
+      messages:         'Messages',
+      reachUs:          'You can reach us via:',
+      welcome:          'Hi! I\'m Eva. Do you have questions about Sila or our services, or would you like to book an appointment? Just ask!'
     }
   };
   var t = translations[cfg.language] || translations.nl;
@@ -504,7 +509,7 @@
         : '';
 
       var cardHtml = '<div class="cb-msg cb-msg-assistant">' +
-        '<span>Je kunt ons bereiken via:</span>' +
+        '<span>' + escapeHtml(t.reachUs) + '</span>' +
         '<div class="cb-contact-card">' +
         '<div class="cb-contact-card-title">' + escapeHtml(t.contactTitle) + '</div>' +
         '<a href="mailto:' + contactInfo.email + '">' + icons.email + ' ' + escapeHtml(contactInfo.email) + '</a>' +
@@ -768,6 +773,45 @@
   }
 
   // =============================================
+  // TAAL: volgt <html lang> op pagina's met een NL/EN knop
+  // =============================================
+  var nlWelcome = cfg.welcomeMessage;
+
+  function applyLanguage(lang) {
+    if (!translations[lang] || lang === cfg.language) return;
+    cfg.language = lang;
+    t = translations[lang];
+    cfg.welcomeMessage = t.welcome || nlWelcome;
+
+    bubble.setAttribute('aria-label', t.open);
+    chatWindow.querySelector('.cb-header-close').setAttribute('aria-label', t.close);
+    messagesList.setAttribute('aria-label', t.messages);
+    inputField.placeholder = t.placeholder;
+    inputField.setAttribute('aria-label', t.placeholder);
+    sendBtn.setAttribute('aria-label', t.send);
+    chatWindow.querySelector('.cb-footer').textContent = t.poweredBy;
+    var sep = messagesList.querySelector('.cb-date-sep span');
+    if (sep) sep.textContent = t.today;
+    var first = messagesList.querySelector('.cb-msg-assistant > span');
+    if (first) first.innerHTML = renderContent(cfg.welcomeMessage);
+
+    if (!cfg.quickReplies) {
+      quickReplies.forEach(function (qr) {
+        qr.label = qr.action === 'demo' ? t.demoLabel : t.contactLabel;
+      });
+      if (quickRepliesEl) renderQuickReplies();
+    }
+  }
+
+  function followPageLanguage() {
+    if (!document.querySelector('.lang-btn')) return;
+    var html = document.documentElement;
+    new MutationObserver(function () { applyLanguage(html.lang); })
+      .observe(html, { attributes: true, attributeFilter: ['lang'] });
+    applyLanguage(html.lang);
+  }
+
+  // =============================================
   // INIT
   // =============================================
   function init() {
@@ -775,6 +819,7 @@
     if (document.getElementById('cb-styles')) return;
     injectStyles();
     buildWidget();
+    followPageLanguage();
   }
 
   if (document.readyState === 'loading') {

@@ -2801,12 +2801,12 @@
         'switch.beheer':       'Maintenance',
         'beheer.chip':         'After delivery',
         'beheer.title':        'What happens after delivery?',
-        'beheer.sub':          'Some builds are never quite finished on delivery day. Models get deprecated, workflows break, regulations change. Beheer is the fixed, monthly layer that takes care of that, for everything Sila builds for you.',
+        'beheer.sub':          'Some builds are never quite finished on delivery day. Models get deprecated, workflows break, regulations change. Management is the fixed, monthly layer that takes care of that, for everything Sila builds for you.',
         'beheer.card1_title':  'It keeps running',
         'beheer.card1_body':   'Sila monitors the automation, resolves issues, and updates it whenever an underlying model or platform changes.',
         'beheer.card2_title':  'It stays compliant',
         'beheer.card2_body':   'The AI register is kept up to date, with a periodic check on what has changed in regulation, plus a short monthly report.',
-        'beheer.cta':          'Already have an implementation with Sila? Ask about Beheer',
+        'beheer.cta':          'Already have an implementation with Sila? Ask about Management',
         'impl.cases_label':    'Inspiration',
         'impl.cases_title':    'What we have already built',
         'impl.cases_sub':      'Get inspired by what we have previously built for our clients.',
@@ -2868,6 +2868,7 @@
     let currentLang = 'nl';
     function applyLangImpl(lang) {
       currentLang = lang;
+      document.documentElement.lang = lang;
       document.querySelectorAll('[data-i18n]').forEach(el => {
         const key = el.dataset.i18n;
         const val = T_IMPL[lang] && T_IMPL[lang][key];
@@ -3103,5 +3104,6 @@ async function bevestigKoop() {
   sync();
 })();
 </script>
+<script src="assets/js/taal.js"></script>
 </body>
 </html>
