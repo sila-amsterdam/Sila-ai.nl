@@ -114,6 +114,7 @@ Heldere artikelen over AI voor het Nederlandse MKB, geschreven door Jamal Allam.
 - [Van pilot naar productie: zo voorkom je AI-stilstand](https://www.sila-ai.nl/kennisbank/pilot-naar-productie.html): Waarom AI-pilots vastlopen, welke fouten vaak voorkomen, hoe je een proces test met echt werk en wat er na de start nodig is om het draaiend te houden.
 - [Een AI-vaardig team bouwen zonder dat iedereen developer wordt](https://www.sila-ai.nl/kennisbank/ai-vaardig-team.html): Welke vaardigheden een team nodig heeft om AI zonder programmeerkennis te gebruiken, hoe je oefent met echt werk en welke afspraken over controle en informatie helpen.
 - [AI-strategie opstellen: van vaag doel naar concreet plan](https://www.sila-ai.nl/kennisbank/ai-strategie-plan.html): Hoe je van een vaag AI-doel een eerste keuze maakt, hoe je risico en gegevens meeweegt, voorkomt dat een plan op papier blijft en welke fouten vaak voorkomen.
+- [Welke processen lenen zich voor automatisering met AI?](https://www.sila-ai.nl/kennisbank/processen-automatiseren-ai.html): Hoe je herkent welk werk geschikt is om met AI te automatiseren, met voorbeelden zoals leads, facturen en overzichten, en wanneer je een proces beter bij een mens laat.
 
 Zie ook: [llms-full.txt](https://www.sila-ai.nl/llms-full.txt) voor de volledige tekst van alle kernpagina's.
 
@@ -135,3 +136,4 @@ Zie ook: [llms-full.txt](https://www.sila-ai.nl/llms-full.txt) voor de volledige
 - [Van pilot naar productie](https://www.sila-ai.nl/kennisbank/pilot-naar-productie.html)
 - [AI-vaardig team](https://www.sila-ai.nl/kennisbank/ai-vaardig-team.html)
 - [AI-strategie opstellen](https://www.sila-ai.nl/kennisbank/ai-strategie-plan.html)
+- [Processen automatiseren](https://www.sila-ai.nl/kennisbank/processen-automatiseren-ai.html)

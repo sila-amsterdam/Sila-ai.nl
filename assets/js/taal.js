@@ -5,6 +5,8 @@
    Zichtbare paginatekst hoort in het vertaalobject van de pagina zelf. */
 (function () {
   var EN = {
+    'Getekende illustratie van twee collega\'s die samen formulieren sorteren naast een laptop': 'Drawn illustration of two colleagues sorting forms together next to a laptop',
+    'Welke processen lenen zich voor automatisering met AI? | Sila': 'Which processes are suitable for automation with AI? | Sila',
     /* menu en losse tekst */
     'Terug': 'Back',
     'Diensten': 'Services',

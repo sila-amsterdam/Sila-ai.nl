@@ -130,4 +130,12 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://www.sila-ai.nl/kennisbank/ai-strategie-plan.html"/>
   </url>
 
+  <url>
+    <loc>https://www.sila-ai.nl/kennisbank/processen-automatiseren-ai.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.sila-ai.nl/kennisbank/processen-automatiseren-ai.html"/>
+  </url>
+
 </urlset>
